@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Football Auction - Live Auction</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#00e63c",
+                    "outline-variant": "#3b4b38",
+                    "background": "#0c160a",
+                    "tertiary-fixed": "#ffdcbc",
+                    "on-surface-variant": "#b9ccb2",
+                    "on-surface": "#dae6d3",
+                    "surface-variant": "#2d382a",
+                    "surface-container-high": "#222d20",
+                    "inverse-surface": "#dae6d3",
+                    "surface-container": "#182216",
+                    "inverse-primary": "#006e17",
+                    "secondary-container": "#fecb00",
+                    "secondary": "#ffecc0",
+                    "outline": "#84967e",
+                    "on-secondary-fixed-variant": "#584400",
+                    "on-primary-container": "#007118",
+                    "surface": "#0c160a",
+                    "tertiary-fixed-dim": "#e8bf97",
+                    "on-error": "#690005",
+                    "tertiary": "#fff8f4",
+                    "surface-container-low": "#141e12",
+                    "on-secondary-container": "#6e5700",
+                    "surface-container-lowest": "#071106",
+                    "on-tertiary-fixed": "#2c1700",
+                    "on-primary-fixed": "#002203",
+                    "on-secondary": "#3d2f00",
+                    "on-background": "#dae6d3",
+                    "error-container": "#93000a",
+                    "on-primary-fixed-variant": "#00530f",
+                    "secondary-fixed": "#ffe08b",
+                    "secondary-fixed-dim": "#f1c100",
+                    "surface-tint": "#00e63c",
+                    "on-error-container": "#ffdad6",
+                    "inverse-on-surface": "#283326",
+                    "primary": "#ebffe3",
+                    "surface-container-highest": "#2d382a",
+                    "on-tertiary-container": "#795b3a",
+                    "on-tertiary-fixed-variant": "#5d4123",
+                    "primary-container": "#00ff44",
+                    "surface-dim": "#0c160a",
+                    "primary-fixed": "#72ff72",
+                    "error": "#ffb4ab",
+                    "on-primary": "#003908",
+                    "tertiary-container": "#ffd5ac",
+                    "on-secondary-fixed": "#241a00",
+                    "surface-bright": "#313c2e",
+                    "on-tertiary": "#442b0f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "16px",
+                    "panel-gap": "2px",
+                    "margin-desktop": "32px",
+                    "unit": "4px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Oswald"],
+                    "headline-lg-mobile": ["Oswald"],
+                    "label-caps": ["Oswald"],
+                    "body-lg": ["\"Source Sans 3\""],
+                    "headline-xl": ["Oswald"],
+                    "body-md": ["\"Source Sans 3\""],
+                    "headline-lg": ["Oswald"],
+                    "stat-value": ["Oswald"]
+            },
+            "fontSize": {
+                    "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-caps": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-xl": ["48px", {"lineHeight": "52px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "stat-value": ["28px", {"lineHeight": "32px", "fontWeight": "700"}]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        body {
+            background-image: linear-gradient(to bottom, rgba(12,22,10,0.9), rgba(12,22,10,1)), url('data:image/svg+xml;utf8,<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><filter id="noiseFilter"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(%23noiseFilter)" opacity="0.03"/></svg>');
+            background-color: #0c160a;
+            color: #dae6d3;
+        }
+        
+        .bento-panel {
+            background: linear-gradient(180deg, #222d20 0%, #182216 100%);
+            border: 1px solid #3b4b38;
+        }
+        
+        .bento-panel-gold {
+            background: linear-gradient(180deg, #3d2f00 0%, #241a00 100%);
+            border: 1px solid #6e5700;
+        }
+        
+        .player-card {
+            background: linear-gradient(135deg, #182216 0%, #0c160a 100%);
+            position: relative;
+            clip-path: polygon(10% 0, 100% 0, 100% 90%, 90% 100%, 0 100%, 0 10%);
+            border: 1px solid #3b4b38;
+        }
+        
+        .player-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            border: 2px solid #00e63c;
+            clip-path: inherit;
+            pointer-events: none;
+            opacity: 0.5;
+        }
+        
+        .player-card-gold {
+            background: linear-gradient(135deg, #fecb00 0%, #6e5700 100%);
+            color: #0c160a;
+        }
+        
+        .player-card-gold::before {
+            border: 2px solid #fff;
+        }
+        
+        .stat-bar {
+            background: repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(218,230,211,0.2) 2px, rgba(218,230,211,0.2) 4px);
+        }
+        
+        .stat-fill {
+            background: repeating-linear-gradient(90deg, transparent, transparent 2px, #00e63c 2px, #00e63c 4px);
+        }
+        
+        .pulse-text {
+            animation: pulse-red 1s infinite alternate;
+        }
+        
+        @keyframes pulse-red {
+            from { color: #ffb4ab; text-shadow: 0 0 10px rgba(255,180,171,0.5); }
+            to { color: #93000a; text-shadow: none; }
+        }
+        
+        .broadcast-feed-item {
+            animation: slideIn 0.3s ease-out forwards;
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateX(20px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col font-body-md bg-background text-on-background selection:bg-primary-fixed-dim selection:text-background overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface w-full top-0 border-b border-outline-variant bg-gradient-to-b from-surface-variant to-surface flex justify-between items-center px-margin-desktop py-4 z-50">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-fixed-dim text-3xl">sports_soccer</span>
+<h1 class="font-display-lg text-headline-lg text-primary-fixed-dim italic tracking-tighter uppercase m-0 leading-none">FOOTBALL AUCTION</h1>
+</div>
+<div class="hidden md:flex gap-1 items-center">
+<a class="text-on-surface-variant hover:bg-surface-container-highest hover:text-primary-fixed-dim transition-transform active:scale-95 px-4 py-2 font-label-caps text-label-caps uppercase flex items-center gap-2 rounded-DEFAULT" href="#">
+<span class="material-symbols-outlined">gavel</span> TRANSFER MARKET
+            </a>
+<a class="text-on-surface-variant hover:bg-surface-container-highest hover:text-primary-fixed-dim transition-transform active:scale-95 px-4 py-2 font-label-caps text-label-caps uppercase flex items-center gap-2 rounded-DEFAULT" href="#">
+<span class="material-symbols-outlined">groups</span> MY CLUB
+            </a>
+<a class="text-primary-fixed-dim border-b-2 border-primary-fixed-dim px-4 py-2 font-label-caps text-label-caps uppercase flex items-center gap-2 rounded-DEFAULT bg-surface-container-highest" href="#">
+<span class="material-symbols-outlined">account_balance</span> AUCTION ROOM
+            </a>
+<a class="text-on-surface-variant hover:bg-surface-container-highest hover:text-primary-fixed-dim transition-transform active:scale-95 px-4 py-2 font-label-caps text-label-caps uppercase flex items-center gap-2 rounded-DEFAULT" href="#">
+<span class="material-symbols-outlined">leaderboard</span> LEADERBOARD
+            </a>
+</div>
+<button class="text-on-surface-variant hover:bg-surface-container-highest hover:text-primary-fixed-dim transition-transform active:scale-95 px-4 py-2 font-label-caps text-label-caps uppercase flex items-center gap-2 border border-outline-variant rounded-DEFAULT">
+<span class="material-symbols-outlined">volume_up</span> 🔊 MUSIC ON
+        </button>
+</header>
+<!-- Main Content Area - Layout: Grid 12 col -->
+<main class="flex-1 w-full px-margin-mobile md:px-margin-desktop py-6 flex flex-col md:flex-row gap-panel-gap relative overflow-hidden pb-16">
+<!-- Left Side: Live Feed & Info (4 cols) -->
+<aside class="w-full md:w-3/12 flex flex-col gap-panel-gap">
+<!-- Room Info Bento -->
+<div class="bento-panel p-4 flex flex-col gap-2 relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-error text-on-error font-label-caps text-[10px] px-2 py-1 rounded-bl-lg font-bold flex items-center gap-1 z-10">
+<span class="w-2 h-2 rounded-full bg-on-error animate-pulse"></span> LIVE
+                </div>
+<h2 class="font-label-caps text-label-caps text-on-surface-variant mb-1 uppercase tracking-widest">Room Status</h2>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-on-surface m-0 uppercase">ELITE LEAGUE</span>
+</div>
+<div class="flex gap-4 mt-2 border-t border-outline-variant pt-2">
+<div>
+<div class="font-label-caps text-[10px] text-on-surface-variant">LOT</div>
+<div class="font-stat-value text-stat-value text-primary-fixed-dim">45<span class="text-sm text-on-surface-variant">/100</span></div>
+</div>
+<div>
+<div class="font-label-caps text-[10px] text-on-surface-variant">TIME</div>
+<div class="font-stat-value text-stat-value text-error pulse-text">00:07</div>
+</div>
+</div>
+</div>
+<!-- Activity Feed Bento -->
+<div class="bento-panel flex-1 flex flex-col min-h-[300px]">
+<div class="p-3 border-b border-outline-variant bg-surface-container-highest flex justify-between items-center">
+<h3 class="font-label-caps text-label-caps text-on-surface m-0 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">history</span> LIVE BIDS
+                    </h3>
+</div>
+<div class="flex-1 overflow-y-auto p-2 flex flex-col gap-1" id="bid-feed">
+<!-- Feed Items -->
+<div class="bg-surface-container p-2 border-l-2 border-primary-fixed-dim text-sm broadcast-feed-item">
+<div class="flex justify-between items-start">
+<span class="font-label-caps text-on-surface">RAHUL FC</span>
+<span class="font-stat-value text-lg text-primary-fixed-dim">₹42 CR</span>
+</div>
+<span class="text-xs text-on-surface-variant">Just now</span>
+</div>
+<div class="bg-surface-container-low p-2 border-l-2 border-outline-variant text-sm broadcast-feed-item opacity-80">
+<div class="flex justify-between items-start">
+<span class="font-label-caps text-on-surface">TANISH</span>
+<span class="font-stat-value text-lg text-on-surface-variant">₹40 CR</span>
+</div>
+<span class="text-xs text-outline">5s ago</span>
+</div>
+<div class="bg-surface-container-low p-2 border-l-2 border-outline-variant text-sm broadcast-feed-item opacity-60">
+<div class="flex justify-between items-start">
+<span class="font-label-caps text-on-surface">VIKRAM XI</span>
+<span class="font-stat-value text-lg text-on-surface-variant">₹35 CR</span>
+</div>
+<span class="text-xs text-outline">12s ago</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Center: The Arena & Card (5 cols) -->
+<section class="w-full md:w-5/12 flex flex-col gap-panel-gap relative">
+<!-- Dramatic Lighting Overlay Effect in CSS -->
+<div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-primary-fixed-dim/10 via-background to-background pointer-events-none z-0"></div>
+<div class="bento-panel flex-1 flex flex-col items-center justify-center p-6 relative z-10 overflow-hidden group">
+<!-- The Player Card -->
+<div class="w-full max-w-[320px] aspect-[1/1.4] player-card player-card-gold flex flex-col p-4 shadow-2xl relative transition-transform duration-300 hover:scale-105">
+<!-- Top Section: OVR & Pos + Flag/Club -->
+<div class="flex justify-between items-start z-10 border-b border-on-secondary-fixed-variant pb-2 mb-2">
+<div class="flex flex-col items-center">
+<span class="font-display-lg text-[64px] leading-[64px] font-bold tracking-tighter m-0">89</span>
+<span class="font-headline-lg text-xl uppercase font-bold">LW</span>
+</div>
+<div class="flex flex-col items-end gap-1">
+<div class="w-10 h-6 border border-on-secondary-fixed-variant bg-surface" data-alt="A small rectangular flag icon of Brazil, vibrant green, yellow, and blue, crisp resolution, minimalist broadcast graphic style against a dark stadium background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSizqte0vaivua5L6GDB2Xx3_rwMqwDw0OX0JDsSOIRO-xPvesDuFBHR6HfhNqtP15oYEKlYmlRA_LDeCQr499IlbbJQDDU3XI8DuTPisYAQbjmqrYHGUcRDTMfGMAPyd3ixBWJ1l-VaaNRsovlM7HVdkB2OKEAb63jDLIoutwHTYkBbpjOeC7D4RkaUgwyvRFdyAt4mFcHhuJ6lrt6zUlby8z1vWbGGfZtoEb5hStrdcqIIu_k8nP')"></div>
+<div class="w-8 h-8 rounded-full border border-on-secondary-fixed-variant bg-surface flex items-center justify-center overflow-hidden" data-alt="A small circular crest logo for Real Madrid football club, simplified icon style, crisp edges, metallic gold accents, isolated broadcast graphic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuACBARLhSsy_6JrAPBDtpTbcQJdSlKmEM7QrmArpxnlMCTRaSvIL3hZRnX7Z_bIwW1LBuKuF0ioN8Ry06DswGBmcKcBmPsIMmKM54RN1VPVz4yvvd4KmdWP_RNRlSiFXndd9aB0WsG4n2ff4A1SrfBZgh6AQLxk-tc8bMsAQp5ncA4ydDwk3N4EKcHaX6DwCEdM9mZYnh-exkNL4gZyRn__rqVZin6TCWyKiG_BcdXo56j7Biqw-aXM')"></div>
+</div>
+</div>
+<!-- Middle: Player Image -->
+<div class="flex-1 relative w-full flex items-end justify-center mb-2 z-10">
+<div class="absolute inset-0 bg-gradient-to-t from-secondary-fixed-dim via-transparent to-transparent z-10 pointer-events-none opacity-80"></div>
+<img class="h-[120%] object-contain object-bottom relative z-0 filter drop-shadow-lg scale-110 -mb-4" data-alt="A dynamic, high-contrast chest-up portrait of football player Vinícius Jr., wearing a white Real Madrid jersey. Dramatic stadium lighting, intense expression, broadcast graphic style overlay, cut out background, sharp edges, late 2010s gaming aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCThJroTborzmJqljq2qr-YysRgeV_c0QwAAPLQIi6G9ZIwX74bQyOMN9TTy1LxHEkKYPaUEPLSiCqLUGdmqEHCQrtatrBLDM0UjvFc1mNZvdXE_JfeqayshWVa2ZIXh44w6OT5eJ2s3NlnUpWXOP9M3virpf4TINyhx6tBm-_eb-M1YyMv-Uv3Utt254viO-tgB9p6kRZYYMlHKkusQVBWqtr4ZGD4JkJmwdXPiqBRMkYeA0cKu1e"/>
+</div>
+<!-- Bottom: Name & Stats -->
+<div class="z-10 flex flex-col bg-on-secondary-fixed-variant/10 p-2 backdrop-blur-sm border-t border-on-secondary-fixed-variant">
+<h2 class="font-headline-xl text-3xl uppercase font-bold text-center tracking-tight mb-2 border-b border-on-secondary-fixed-variant pb-1">VINÍCIUS JR.</h2>
+<div class="grid grid-cols-2 gap-x-4 gap-y-1 font-label-caps text-[12px] font-bold">
+<div class="flex justify-between items-center"><span class="opacity-70">PAC</span> <span>95</span></div>
+<div class="flex justify-between items-center"><span class="opacity-70">DRI</span> <span>90</span></div>
+<div class="flex justify-between items-center"><span class="opacity-70">SHO</span> <span>82</span></div>
+<div class="flex justify-between items-center"><span class="opacity-70">DEF</span> <span>29</span></div>
+<div class="flex justify-between items-center"><span class="opacity-70">PAS</span> <span>81</span></div>
+<div class="flex justify-between items-center"><span class="opacity-70">PHY</span> <span>68</span></div>
+</div>
+</div>
+</div>
+<!-- Card Glow -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-secondary-container rounded-full blur-[100px] opacity-20 group-hover:opacity-40 transition-opacity pointer-events-none z-0"></div>
+</div>
+</section>
+<!-- Right Side: Action Area (4 cols) -->
+<aside class="w-full md:w-4/12 flex flex-col gap-panel-gap">
+<!-- Current Bid Huge Status -->
+<div class="bento-panel flex flex-col items-center justify-center p-8 text-center min-h-[200px]">
+<h4 class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2">Current Bid</h4>
+<div class="font-display-lg text-[64px] leading-none text-secondary-fixed-dim font-bold drop-shadow-[0_0_15px_rgba(241,193,0,0.4)] mb-2">
+                    ₹42 CR
+                </div>
+<div class="inline-flex items-center gap-2 bg-surface-container-highest px-4 py-1 border border-outline-variant rounded-DEFAULT">
+<span class="w-2 h-2 rounded-full bg-primary-fixed-dim"></span>
+<span class="font-label-caps text-sm text-on-surface uppercase">Leading: RAHUL FC</span>
+</div>
+</div>
+<!-- Action Controls -->
+<div class="bento-panel flex-1 flex flex-col p-4 gap-4">
+<div class="flex justify-between items-end border-b border-outline-variant pb-2">
+<div>
+<div class="font-label-caps text-[10px] text-on-surface-variant">YOUR BUDGET</div>
+<div class="font-stat-value text-xl text-on-surface">₹150 CR</div>
+</div>
+<div class="text-right">
+<div class="font-label-caps text-[10px] text-on-surface-variant">NEXT MIN BID</div>
+<div class="font-stat-value text-xl text-primary-fixed-dim">₹43 CR</div>
+</div>
+</div>
+<!-- Main CTA -->
+<button class="w-full bg-primary-fixed-dim text-background hover:bg-primary-fixed hover:text-on-primary-fixed active:scale-[0.98] transition-all font-headline-xl text-3xl py-6 uppercase font-bold flex items-center justify-center gap-3 relative overflow-hidden group clip-button" style="clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);">
+<div class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+<span class="material-symbols-outlined text-4xl relative z-10">gavel</span>
+<span class="relative z-10">BID ₹43 CR</span>
+</button>
+<!-- Increment Buttons -->
+<div class="grid grid-cols-3 gap-2 mt-2">
+<button class="bg-surface-container-high border border-outline-variant text-on-surface hover:border-primary-fixed-dim hover:text-primary-fixed-dim font-stat-value text-xl py-3 active:bg-surface-container-highest transition-colors">
+                        +1 CR
+                    </button>
+<button class="bg-surface-container-high border border-outline-variant text-on-surface hover:border-primary-fixed-dim hover:text-primary-fixed-dim font-stat-value text-xl py-3 active:bg-surface-container-highest transition-colors">
+                        +2 CR
+                    </button>
+<button class="bg-surface-container-high border border-outline-variant text-on-surface hover:border-primary-fixed-dim hover:text-primary-fixed-dim font-stat-value text-xl py-3 active:bg-surface-container-highest transition-colors">
+                        +5 CR
+                    </button>
+</div>
+<button class="mt-auto w-full border border-error text-error hover:bg-error hover:text-on-error font-label-caps py-3 uppercase tracking-widest transition-colors clip-button text-xs" style="clip-path: polygon(5px 0, 100% 0, 100% calc(100% - 5px), calc(100% - 5px) 100%, 0 100%, 0 5px);">
+                    FOLD / WITHDRAW
+                </button>
+</div>
+</aside>
+</main>
+<!-- Bottom Budget Bar (Footer Replacement) -->
+<footer class="fixed bottom-0 w-full bg-surface-container-lowest border-t border-primary-fixed-dim/30 z-50 flex flex-col p-2 gap-1 h-auto min-h-[48px] backdrop-blur-md bg-black/90">
+<div class="w-full flex justify-between items-center px-4">
+<span class="font-label-caps text-[10px] text-on-surface-variant tracking-[0.2em]">OPPONENT BUDGETS</span>
+<span class="font-label-caps text-[10px] text-primary-fixed-dim tracking-[0.2em] animate-pulse">LIVE SYNC</span>
+</div>
+<div class="w-full flex gap-1 h-6 px-4">
+<!-- Player 1 Bar -->
+<div class="flex-1 flex flex-col justify-end group relative">
+<div class="text-[10px] font-label-caps text-on-surface absolute -top-4 left-0 opacity-0 group-hover:opacity-100 transition-opacity">RAHUL: ₹108 CR</div>
+<div class="w-full h-full bg-surface-container border border-outline-variant overflow-hidden relative">
+<div class="absolute left-0 top-0 bottom-0 w-[60%] stat-fill"></div>
+</div>
+</div>
+<!-- Player 2 Bar -->
+<div class="flex-1 flex flex-col justify-end group relative">
+<div class="text-[10px] font-label-caps text-on-surface absolute -top-4 left-0 opacity-0 group-hover:opacity-100 transition-opacity">TANISH: ₹80 CR</div>
+<div class="w-full h-full bg-surface-container border border-outline-variant overflow-hidden relative">
+<div class="absolute left-0 top-0 bottom-0 w-[45%] stat-fill opacity-70"></div>
+</div>
+</div>
+<!-- Player 3 Bar -->
+<div class="flex-1 flex flex-col justify-end group relative">
+<div class="text-[10px] font-label-caps text-on-surface absolute -top-4 left-0 opacity-0 group-hover:opacity-100 transition-opacity">VIKRAM: ₹130 CR</div>
+<div class="w-full h-full bg-surface-container border border-outline-variant overflow-hidden relative">
+<div class="absolute left-0 top-0 bottom-0 w-[80%] stat-fill opacity-50"></div>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

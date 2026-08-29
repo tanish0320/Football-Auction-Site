@@ -1,0 +1,2450 @@
+[
+  {
+    "name": "Ozil",
+    "position": "CAM",
+    "nationality": "Germany",
+    "rating": 89
+  },
+  {
+    "name": "James Rodriguez",
+    "position": "CAM",
+    "nationality": "Colombia",
+    "rating": 87
+  },
+  {
+    "name": "De Bruyne",
+    "position": "CAM",
+    "nationality": "Belgium",
+    "rating": 91
+  },
+  {
+    "name": "Muller",
+    "position": "CAM",
+    "nationality": "Germany",
+    "rating": 88
+  },
+  {
+    "name": "Reus",
+    "position": "CAM",
+    "nationality": "Germany",
+    "rating": 88
+  },
+  {
+    "name": "David Silva",
+    "position": "CAM",
+    "nationality": "Spain",
+    "rating": 90
+  },
+  {
+    "name": "Cazorla",
+    "position": "CAM",
+    "nationality": "Spain",
+    "rating": 87
+  },
+  {
+    "name": "Isco",
+    "position": "CAM",
+    "nationality": "Spain",
+    "rating": 87
+  },
+  {
+    "name": "Gotze",
+    "position": "CAM",
+    "nationality": "Germany",
+    "rating": 87
+  },
+  {
+    "name": "Eriksen",
+    "position": "CAM",
+    "nationality": "Denmark",
+    "rating": 88
+  },
+  {
+    "name": "Thiago",
+    "position": "CAM",
+    "nationality": "Spain",
+    "rating": 87
+  },
+  {
+    "name": "Moutinho",
+    "position": "CAM",
+    "nationality": "Portugal",
+    "rating": 84
+  },
+  {
+    "name": "Draxler",
+    "position": "CAM",
+    "nationality": "Germany",
+    "rating": 84
+  },
+  {
+    "name": "Firmino",
+    "position": "CAM",
+    "nationality": "Brazil",
+    "rating": 87
+  },
+  {
+    "name": "Kagawa",
+    "position": "CAM",
+    "nationality": "Japan",
+    "rating": 82
+  },
+  {
+    "name": "Oscar",
+    "position": "CAM",
+    "nationality": "Brazil",
+    "rating": 83
+  },
+  {
+    "name": "Sneijder",
+    "position": "CAM",
+    "nationality": "Netherlands",
+    "rating": 89
+  },
+  {
+    "name": "Mertens",
+    "position": "CAM",
+    "nationality": "Belgium",
+    "rating": 85
+  },
+  {
+    "name": "Kaka",
+    "position": "CAM",
+    "nationality": "Brazil",
+    "rating": 90
+  },
+  {
+    "name": "Lampard",
+    "position": "CAM",
+    "nationality": "England",
+    "rating": 88
+  },
+  {
+    "name": "Nasri",
+    "position": "CAM",
+    "nationality": "France",
+    "rating": 86
+  },
+  {
+    "name": "Rosicky",
+    "position": "CAM",
+    "nationality": "Czech Republic",
+    "rating": 84
+  },
+  {
+    "name": "Seedorf",
+    "position": "CAM",
+    "nationality": "Netherlands",
+    "rating": 85
+  },
+  {
+    "name": "Pastore",
+    "position": "CAM",
+    "nationality": "Argentina",
+    "rating": 85
+  },
+  {
+    "name": "Ronaldinho",
+    "position": "CAM",
+    "nationality": "Brazil",
+    "rating": 91
+  },
+  {
+    "name": "Honda",
+    "position": "CAM",
+    "nationality": "Japan",
+    "rating": 81
+  },
+  {
+    "name": "Taarabt",
+    "position": "CAM",
+    "nationality": "Morocco",
+    "rating": 81
+  },
+  {
+    "name": "Gourcuff",
+    "position": "CAM",
+    "nationality": "France",
+    "rating": 83
+  },
+  {
+    "name": "Fekir",
+    "position": "CAM",
+    "nationality": "France",
+    "rating": 85
+  },
+  {
+    "name": "Alli",
+    "position": "CAM",
+    "nationality": "England",
+    "rating": 85
+  },
+  {
+    "name": "Mkhitaryan",
+    "position": "CAM",
+    "nationality": "Armenia",
+    "rating": 86
+  },
+  {
+    "name": "Forsberg",
+    "position": "CAM",
+    "nationality": "Sweden",
+    "rating": 83
+  },
+  {
+    "name": "Ziyech",
+    "position": "CAM",
+    "nationality": "Morocco",
+    "rating": 84
+  },
+  {
+    "name": "Sabitzer",
+    "position": "CAM",
+    "nationality": "Austria",
+    "rating": 83
+  },
+  {
+    "name": "Luis Alberto",
+    "position": "CAM",
+    "nationality": "Spain",
+    "rating": 82
+  },
+  {
+    "name": "Bernardo Silva",
+    "position": "CAM",
+    "nationality": "Portugal",
+    "rating": 87
+  },
+  {
+    "name": "Lingard",
+    "position": "CAM",
+    "nationality": "England",
+    "rating": 80
+  },
+  {
+    "name": "Deco",
+    "position": "CAM",
+    "nationality": "Portugal",
+    "rating": 87
+  },
+  {
+    "name": "Ballack",
+    "position": "CAM",
+    "nationality": "Germany",
+    "rating": 88
+  },
+  {
+    "name": "Juninho",
+    "position": "CAM",
+    "nationality": "Brazil",
+    "rating": 85
+  },
+  {
+    "name": "Juan Mata",
+    "position": "CAM",
+    "nationality": "Spain",
+    "rating": 86
+  },
+  {
+    "name": "Ben Arfa",
+    "position": "CAM",
+    "nationality": "France",
+    "rating": 83
+  },
+  {
+    "name": "Papu Gomez",
+    "position": "CAM",
+    "nationality": "Argentina",
+    "rating": 85
+  },
+  {
+    "name": "Rakitic",
+    "position": "CAM",
+    "nationality": "Croatia",
+    "rating": 87
+  },
+  {
+    "name": "Vidic",
+    "position": "CB",
+    "nationality": "Serbia",
+    "rating": 90
+  },
+  {
+    "name": "Ferdinand",
+    "position": "CB",
+    "nationality": "England",
+    "rating": 87
+  },
+  {
+    "name": "Puyol",
+    "position": "CB",
+    "nationality": "Spain",
+    "rating": 87
+  },
+  {
+    "name": "Terry",
+    "position": "CB",
+    "nationality": "England",
+    "rating": 90
+  },
+  {
+    "name": "Chiellini",
+    "position": "CB",
+    "nationality": "Italy",
+    "rating": 90
+  },
+  {
+    "name": "Nesta",
+    "position": "CB",
+    "nationality": "Italy",
+    "rating": 87
+  },
+  {
+    "name": "Pique",
+    "position": "CB",
+    "nationality": "Spain",
+    "rating": 87
+  },
+  {
+    "name": "Pepe",
+    "position": "CB",
+    "nationality": "Portugal",
+    "rating": 87
+  },
+  {
+    "name": "Mertesacker",
+    "position": "CB",
+    "nationality": "Germany",
+    "rating": 84
+  },
+  {
+    "name": "Lucio",
+    "position": "CB",
+    "nationality": "Brazil",
+    "rating": 87
+  },
+  {
+    "name": "Carragher",
+    "position": "CB",
+    "nationality": "England",
+    "rating": 83
+  },
+  {
+    "name": "Carvalho",
+    "position": "CB",
+    "nationality": "Portugal",
+    "rating": 87
+  },
+  {
+    "name": "Cannavaro",
+    "position": "CB",
+    "nationality": "Italy",
+    "rating": 89
+  },
+  {
+    "name": "Thiago Silva",
+    "position": "CB",
+    "nationality": "Brazil",
+    "rating": 90
+  },
+  {
+    "name": "David Luiz",
+    "position": "CB",
+    "nationality": "Brazil",
+    "rating": 84
+  },
+  {
+    "name": "Materazzi",
+    "position": "CB",
+    "nationality": "Italy",
+    "rating": 84
+  },
+  {
+    "name": "Kompany",
+    "position": "CB",
+    "nationality": "Belgium",
+    "rating": 88
+  },
+  {
+    "name": "Barzagli",
+    "position": "CB",
+    "nationality": "Italy",
+    "rating": 86
+  },
+  {
+    "name": "Godin",
+    "position": "CB",
+    "nationality": "Uruguay",
+    "rating": 88
+  },
+  {
+    "name": "Hummels",
+    "position": "CB",
+    "nationality": "Germany",
+    "rating": 88
+  },
+  {
+    "name": "Boateng",
+    "position": "CB",
+    "nationality": "Germany",
+    "rating": 87
+  },
+  {
+    "name": "Ramos",
+    "position": "CB",
+    "nationality": "Spain",
+    "rating": 91
+  },
+  {
+    "name": "Mascherano",
+    "position": "CB",
+    "nationality": "Argentina",
+    "rating": 87
+  },
+  {
+    "name": "Koscielny",
+    "position": "CB",
+    "nationality": "France",
+    "rating": 86
+  },
+  {
+    "name": "Lovren",
+    "position": "CB",
+    "nationality": "Croatia",
+    "rating": 82
+  },
+  {
+    "name": "Otamendi",
+    "position": "CB",
+    "nationality": "Argentina",
+    "rating": 84
+  },
+  {
+    "name": "Dante",
+    "position": "CB",
+    "nationality": "Brazil",
+    "rating": 84
+  },
+  {
+    "name": "Bonucci",
+    "position": "CB",
+    "nationality": "Italy",
+    "rating": 88
+  },
+  {
+    "name": "Varane",
+    "position": "CB",
+    "nationality": "France",
+    "rating": 88
+  },
+  {
+    "name": "Koulibaly",
+    "position": "CB",
+    "nationality": "Senegal",
+    "rating": 89
+  },
+  {
+    "name": "Manolas",
+    "position": "CB",
+    "nationality": "Greece",
+    "rating": 85
+  },
+  {
+    "name": "Benatia",
+    "position": "CB",
+    "nationality": "Morocco",
+    "rating": 84
+  },
+  {
+    "name": "Sule",
+    "position": "CB",
+    "nationality": "Germany",
+    "rating": 85
+  },
+  {
+    "name": "Marquinhos",
+    "position": "CB",
+    "nationality": "Brazil",
+    "rating": 87
+  },
+  {
+    "name": "Umtiti",
+    "position": "CB",
+    "nationality": "France",
+    "rating": 86
+  },
+  {
+    "name": "Van Dijk",
+    "position": "CB",
+    "nationality": "Netherlands",
+    "rating": 91
+  },
+  {
+    "name": "De Vrij",
+    "position": "CB",
+    "nationality": "Netherlands",
+    "rating": 86
+  },
+  {
+    "name": "Skriniar",
+    "position": "CB",
+    "nationality": "Slovakia",
+    "rating": 87
+  },
+  {
+    "name": "Acerbi",
+    "position": "CB",
+    "nationality": "Italy",
+    "rating": 84
+  },
+  {
+    "name": "Gimenez",
+    "position": "CB",
+    "nationality": "Uruguay",
+    "rating": 87
+  },
+  {
+    "name": "Laporte",
+    "position": "CB",
+    "nationality": "Spain",
+    "rating": 87
+  },
+  {
+    "name": "Savic",
+    "position": "CB",
+    "nationality": "Montenegro",
+    "rating": 85
+  },
+  {
+    "name": "Rudiger",
+    "position": "CB",
+    "nationality": "Germany",
+    "rating": 85
+  },
+  {
+    "name": "Nacho",
+    "position": "CB",
+    "nationality": "Spain",
+    "rating": 82
+  },
+  {
+    "name": "Kimpembe",
+    "position": "CB",
+    "nationality": "France",
+    "rating": 83
+  },
+  {
+    "name": "Stones",
+    "position": "CB",
+    "nationality": "England",
+    "rating": 82
+  },
+  {
+    "name": "Miranda",
+    "position": "CB",
+    "nationality": "Brazil",
+    "rating": 85
+  },
+  {
+    "name": "Caceres",
+    "position": "CB",
+    "nationality": "Uruguay",
+    "rating": 81
+  },
+  {
+    "name": "Matip",
+    "position": "CB",
+    "nationality": "Cameroon",
+    "rating": 83
+  },
+  {
+    "name": "Badstuber",
+    "position": "CB",
+    "nationality": "Germany",
+    "rating": 82
+  },
+  {
+    "name": "Kolo Toure",
+    "position": "CB",
+    "nationality": "Ivory Coast",
+    "rating": 84
+  },
+  {
+    "name": "Alderweireld",
+    "position": "CB",
+    "nationality": "Belgium",
+    "rating": 87
+  },
+  {
+    "name": "Akanji",
+    "position": "CB",
+    "nationality": "Switzerland",
+    "rating": 84
+  },
+  {
+    "name": "Inigo Martinez",
+    "position": "CB",
+    "nationality": "Spain",
+    "rating": 85
+  },
+  {
+    "name": "Kjaer",
+    "position": "CB",
+    "nationality": "Denmark",
+    "rating": 83
+  },
+  {
+    "name": "Fonte",
+    "position": "CB",
+    "nationality": "Portugal",
+    "rating": 81
+  },
+  {
+    "name": "Evans",
+    "position": "CB",
+    "nationality": "Northern Ireland",
+    "rating": 81
+  },
+  {
+    "name": "Sokratis",
+    "position": "CB",
+    "nationality": "Greece",
+    "rating": 83
+  },
+  {
+    "name": "Naldo",
+    "position": "CB",
+    "nationality": "Brazil",
+    "rating": 83
+  },
+  {
+    "name": "Gary Cahill",
+    "position": "CB",
+    "nationality": "England",
+    "rating": 83
+  },
+  {
+    "name": "Busquets",
+    "position": "CDM",
+    "nationality": "Spain",
+    "rating": 89
+  },
+  {
+    "name": "Alonso",
+    "position": "CDM",
+    "nationality": "Spain",
+    "rating": 90
+  },
+  {
+    "name": "Matic",
+    "position": "CDM",
+    "nationality": "Serbia",
+    "rating": 85
+  },
+  {
+    "name": "De Rossi",
+    "position": "CDM",
+    "nationality": "Italy",
+    "rating": 87
+  },
+  {
+    "name": "Motta",
+    "position": "CDM",
+    "nationality": "Italy/Brazil",
+    "rating": 85
+  },
+  {
+    "name": "Medel",
+    "position": "CDM",
+    "nationality": "Chile",
+    "rating": 82
+  },
+  {
+    "name": "Khedira",
+    "position": "CDM",
+    "nationality": "Germany",
+    "rating": 85
+  },
+  {
+    "name": "Witsel",
+    "position": "CDM",
+    "nationality": "Belgium",
+    "rating": 85
+  },
+  {
+    "name": "Fernandinho",
+    "position": "CDM",
+    "nationality": "Brazil",
+    "rating": 86
+  },
+  {
+    "name": "Carrick",
+    "position": "CDM",
+    "nationality": "England",
+    "rating": 84
+  },
+  {
+    "name": "Casemiro",
+    "position": "CDM",
+    "nationality": "Brazil",
+    "rating": 89
+  },
+  {
+    "name": "Barry",
+    "position": "CDM",
+    "nationality": "England",
+    "rating": 82
+  },
+  {
+    "name": "Fabinho",
+    "position": "CDM",
+    "nationality": "Brazil",
+    "rating": 86
+  },
+  {
+    "name": "Cambiasso",
+    "position": "CDM",
+    "nationality": "Argentina",
+    "rating": 85
+  },
+  {
+    "name": "Gattuso",
+    "position": "CDM",
+    "nationality": "Italy",
+    "rating": 83
+  },
+  {
+    "name": "Nigel De Jong",
+    "position": "CDM",
+    "nationality": "Netherlands",
+    "rating": 82
+  },
+  {
+    "name": "Matuidi",
+    "position": "CDM",
+    "nationality": "France",
+    "rating": 85
+  },
+  {
+    "name": "Essien",
+    "position": "CDM",
+    "nationality": "Ghana",
+    "rating": 87
+  },
+  {
+    "name": "Ramires",
+    "position": "CDM",
+    "nationality": "Brazil",
+    "rating": 82
+  },
+  {
+    "name": "Illarramendi",
+    "position": "CDM",
+    "nationality": "Spain",
+    "rating": 83
+  },
+  {
+    "name": "Kimmich",
+    "position": "CDM",
+    "nationality": "Germany",
+    "rating": 88
+  },
+  {
+    "name": "L. Bender",
+    "position": "CDM",
+    "nationality": "Germany",
+    "rating": 82
+  },
+  {
+    "name": "S. Bender",
+    "position": "CDM",
+    "nationality": "Germany",
+    "rating": 83
+  },
+  {
+    "name": "Gueye",
+    "position": "CDM",
+    "nationality": "Senegal",
+    "rating": 84
+  },
+  {
+    "name": "Kondogbia",
+    "position": "CDM",
+    "nationality": "France",
+    "rating": 82
+  },
+  {
+    "name": "Ndidi",
+    "position": "CDM",
+    "nationality": "Nigeria",
+    "rating": 82
+  },
+  {
+    "name": "Brozovic",
+    "position": "CDM",
+    "nationality": "Croatia",
+    "rating": 85
+  },
+  {
+    "name": "Krychowiak",
+    "position": "CDM",
+    "nationality": "Poland",
+    "rating": 83
+  },
+  {
+    "name": "Shelvey",
+    "position": "CDM",
+    "nationality": "England",
+    "rating": 79
+  },
+  {
+    "name": "Biglia",
+    "position": "CDM",
+    "nationality": "Argentina",
+    "rating": 82
+  },
+  {
+    "name": "Leiva",
+    "position": "CDM",
+    "nationality": "Brazil",
+    "rating": 82
+  },
+  {
+    "name": "Obi Mikel",
+    "position": "CDM",
+    "nationality": "Nigeria",
+    "rating": 82
+  },
+  {
+    "name": "Makelele",
+    "position": "CDM",
+    "nationality": "France",
+    "rating": 84
+  },
+  {
+    "name": "Dendoncker",
+    "position": "CDM",
+    "nationality": "Belgium",
+    "rating": 79
+  },
+  {
+    "name": "Iniesta",
+    "position": "CM",
+    "nationality": "Spain",
+    "rating": 91
+  },
+  {
+    "name": "Kroos",
+    "position": "CM",
+    "nationality": "Germany",
+    "rating": 90
+  },
+  {
+    "name": "Modric",
+    "position": "CM",
+    "nationality": "Croatia",
+    "rating": 90
+  },
+  {
+    "name": "Pogba",
+    "position": "CM",
+    "nationality": "France",
+    "rating": 88
+  },
+  {
+    "name": "Fabregas",
+    "position": "CM",
+    "nationality": "Spain",
+    "rating": 87
+  },
+  {
+    "name": "Vidal",
+    "position": "CM",
+    "nationality": "Chile",
+    "rating": 87
+  },
+  {
+    "name": "Schweinsteiger",
+    "position": "CM",
+    "nationality": "Germany",
+    "rating": 89
+  },
+  {
+    "name": "Yaya Toure",
+    "position": "CM",
+    "nationality": "Ivory Coast",
+    "rating": 89
+  },
+  {
+    "name": "Verratti",
+    "position": "CM",
+    "nationality": "Italy",
+    "rating": 87
+  },
+  {
+    "name": "Gundogan",
+    "position": "CM",
+    "nationality": "Germany",
+    "rating": 86
+  },
+  {
+    "name": "Pjanic",
+    "position": "CM",
+    "nationality": "Bosnia and Herzegovina",
+    "rating": 86
+  },
+  {
+    "name": "Marchisio",
+    "position": "CM",
+    "nationality": "Italy",
+    "rating": 85
+  },
+  {
+    "name": "Koke",
+    "position": "CM",
+    "nationality": "Spain",
+    "rating": 85
+  },
+  {
+    "name": "Nainggolan",
+    "position": "CM",
+    "nationality": "Belgium",
+    "rating": 85
+  },
+  {
+    "name": "Xhaka",
+    "position": "CM",
+    "nationality": "Switzerland",
+    "rating": 82
+  },
+  {
+    "name": "Parejo",
+    "position": "CM",
+    "nationality": "Spain",
+    "rating": 83
+  },
+  {
+    "name": "Ramsey",
+    "position": "CM",
+    "nationality": "Wales",
+    "rating": 84
+  },
+  {
+    "name": "Hamsik",
+    "position": "CM",
+    "nationality": "Slovakia",
+    "rating": 85
+  },
+  {
+    "name": "Ander Herrera",
+    "position": "CM",
+    "nationality": "Spain",
+    "rating": 82
+  },
+  {
+    "name": "Wilshere",
+    "position": "CM",
+    "nationality": "England",
+    "rating": 82
+  },
+  {
+    "name": "Gabi",
+    "position": "CM",
+    "nationality": "Spain",
+    "rating": 82
+  },
+  {
+    "name": "Gerrard",
+    "position": "CM",
+    "nationality": "England",
+    "rating": 89
+  },
+  {
+    "name": "Pirlo",
+    "position": "CM",
+    "nationality": "Italy",
+    "rating": 89
+  },
+  {
+    "name": "Wijnaldum",
+    "position": "CM",
+    "nationality": "Netherlands",
+    "rating": 83
+  },
+  {
+    "name": "Moussa Dembele",
+    "position": "CM",
+    "nationality": "Belgium",
+    "rating": 82
+  },
+  {
+    "name": "Milner",
+    "position": "CM",
+    "nationality": "England",
+    "rating": 82
+  },
+  {
+    "name": "Kante",
+    "position": "CM",
+    "nationality": "France",
+    "rating": 88
+  },
+  {
+    "name": "Saul",
+    "position": "CM",
+    "nationality": "Spain",
+    "rating": 84
+  },
+  {
+    "name": "Jorginho",
+    "position": "CM",
+    "nationality": "Italy",
+    "rating": 85
+  },
+  {
+    "name": "Henderson",
+    "position": "CM",
+    "nationality": "England",
+    "rating": 84
+  },
+  {
+    "name": "Kovacic",
+    "position": "CM",
+    "nationality": "Croatia",
+    "rating": 85
+  },
+  {
+    "name": "Rabiot",
+    "position": "CM",
+    "nationality": "France",
+    "rating": 83
+  },
+  {
+    "name": "Goretzka",
+    "position": "CM",
+    "nationality": "Germany",
+    "rating": 86
+  },
+  {
+    "name": "Tielemans",
+    "position": "CM",
+    "nationality": "Belgium",
+    "rating": 84
+  },
+  {
+    "name": "Milinkovic-Savic",
+    "position": "CM",
+    "nationality": "Serbia",
+    "rating": 86
+  },
+  {
+    "name": "Weigl",
+    "position": "CM",
+    "nationality": "Germany",
+    "rating": 82
+  },
+  {
+    "name": "Xavi",
+    "position": "CM",
+    "nationality": "Spain",
+    "rating": 91
+  },
+  {
+    "name": "Scholes",
+    "position": "CM",
+    "nationality": "England",
+    "rating": 87
+  },
+  {
+    "name": "Arteta",
+    "position": "CM",
+    "nationality": "Spain",
+    "rating": 83
+  },
+  {
+    "name": "Ji-Sung Park",
+    "position": "CM",
+    "nationality": "South Korea",
+    "rating": 81
+  },
+  {
+    "name": "Fellaini",
+    "position": "CM",
+    "nationality": "Belgium",
+    "rating": 82
+  },
+  {
+    "name": "Zielinski",
+    "position": "CM",
+    "nationality": "Poland",
+    "rating": 83
+  },
+  {
+    "name": "Strootman",
+    "position": "CM",
+    "nationality": "Netherlands",
+    "rating": 84
+  },
+  {
+    "name": "Nocerino",
+    "position": "CM",
+    "nationality": "Italy",
+    "rating": 81
+  },
+  {
+    "name": "Allan",
+    "position": "CM",
+    "nationality": "Brazil",
+    "rating": 83
+  },
+  {
+    "name": "Neuer",
+    "position": "GK",
+    "nationality": "Germany",
+    "rating": 92
+  },
+  {
+    "name": "De Gea",
+    "position": "GK",
+    "nationality": "Spain",
+    "rating": 90
+  },
+  {
+    "name": "Courtois",
+    "position": "GK",
+    "nationality": "Belgium",
+    "rating": 90
+  },
+  {
+    "name": "Cech",
+    "position": "GK",
+    "nationality": "Czech Republic",
+    "rating": 90
+  },
+  {
+    "name": "LLoris",
+    "position": "GK",
+    "nationality": "France",
+    "rating": 89
+  },
+  {
+    "name": "Handanovic",
+    "position": "GK",
+    "nationality": "Slovenia",
+    "rating": 88
+  },
+  {
+    "name": "Hart",
+    "position": "GK",
+    "nationality": "England",
+    "rating": 87
+  },
+  {
+    "name": "Buffon",
+    "position": "GK",
+    "nationality": "Italy",
+    "rating": 91
+  },
+  {
+    "name": "Bravo",
+    "position": "GK",
+    "nationality": "Chile",
+    "rating": 84
+  },
+  {
+    "name": "Mandanda",
+    "position": "GK",
+    "nationality": "France",
+    "rating": 84
+  },
+  {
+    "name": "Oblak",
+    "position": "GK",
+    "nationality": "Slovenia",
+    "rating": 91
+  },
+  {
+    "name": "Navas",
+    "position": "GK",
+    "nationality": "Costa Rica",
+    "rating": 84
+  },
+  {
+    "name": "Ter Stegen",
+    "position": "GK",
+    "nationality": "Germany",
+    "rating": 90
+  },
+  {
+    "name": "Muslera",
+    "position": "GK",
+    "nationality": "Uruguay",
+    "rating": 85
+  },
+  {
+    "name": "Sommer",
+    "position": "GK",
+    "nationality": "Switzerland",
+    "rating": 84
+  },
+  {
+    "name": "Begovic",
+    "position": "GK",
+    "nationality": "Bosnia and Herzegovina",
+    "rating": 82
+  },
+  {
+    "name": "Sirigu",
+    "position": "GK",
+    "nationality": "Italy",
+    "rating": 83
+  },
+  {
+    "name": "Julio Cesar",
+    "position": "GK",
+    "nationality": "Brazil",
+    "rating": 87
+  },
+  {
+    "name": "Casillas",
+    "position": "GK",
+    "nationality": "Spain",
+    "rating": 89
+  },
+  {
+    "name": "Valdes",
+    "position": "GK",
+    "nationality": "Spain",
+    "rating": 87
+  },
+  {
+    "name": "Reina",
+    "position": "GK",
+    "nationality": "Spain",
+    "rating": 86
+  },
+  {
+    "name": "Alisson",
+    "position": "GK",
+    "nationality": "Brazil",
+    "rating": 89
+  },
+  {
+    "name": "Ochoa",
+    "position": "GK",
+    "nationality": "Mexico",
+    "rating": 83
+  },
+  {
+    "name": "Weidenfeller",
+    "position": "GK",
+    "nationality": "Germany",
+    "rating": 84
+  },
+  {
+    "name": "Szczesny",
+    "position": "GK",
+    "nationality": "Poland",
+    "rating": 85
+  },
+  {
+    "name": "Ospina",
+    "position": "GK",
+    "nationality": "Colombia",
+    "rating": 82
+  },
+  {
+    "name": "K Schmeichel",
+    "position": "GK",
+    "nationality": "Denmark",
+    "rating": 85
+  },
+  {
+    "name": "Patricio",
+    "position": "GK",
+    "nationality": "Portugal",
+    "rating": 86
+  },
+  {
+    "name": "Friedel",
+    "position": "GK",
+    "nationality": "USA",
+    "rating": 80
+  },
+  {
+    "name": "Howard",
+    "position": "GK",
+    "nationality": "USA",
+    "rating": 82
+  },
+  {
+    "name": "Ederson",
+    "position": "GK",
+    "nationality": "Brazil",
+    "rating": 89
+  },
+  {
+    "name": "Hradecky",
+    "position": "GK",
+    "nationality": "Finland",
+    "rating": 83
+  },
+  {
+    "name": "Mignolet",
+    "position": "GK",
+    "nationality": "Belgium",
+    "rating": 84
+  },
+  {
+    "name": "Ospina",
+    "position": "GK",
+    "nationality": "Colombia",
+    "rating": 82
+  },
+  {
+    "name": "Casteels",
+    "position": "GK",
+    "nationality": "Belgium",
+    "rating": 82
+  },
+  {
+    "name": "Fabianski",
+    "position": "GK",
+    "nationality": "Poland",
+    "rating": 82
+  },
+  {
+    "name": "Van Der Sar",
+    "position": "GK",
+    "nationality": "Netherlands",
+    "rating": 88
+  },
+  {
+    "name": "Given",
+    "position": "GK",
+    "nationality": "Ireland",
+    "rating": 84
+  },
+  {
+    "name": "Sergio Romero",
+    "position": "GK",
+    "nationality": "Argentina",
+    "rating": 83
+  },
+  {
+    "name": "Trapp",
+    "position": "GK",
+    "nationality": "Germany",
+    "rating": 83
+  },
+  {
+    "name": "Marcelo",
+    "position": "LB",
+    "nationality": "Brazil",
+    "rating": 88
+  },
+  {
+    "name": "Alaba",
+    "position": "LB",
+    "nationality": "Austria",
+    "rating": 88
+  },
+  {
+    "name": "Alba",
+    "position": "LB",
+    "nationality": "Spain",
+    "rating": 87
+  },
+  {
+    "name": "Rodriguez",
+    "position": "LB",
+    "nationality": "Switzerland",
+    "rating": 82
+  },
+  {
+    "name": "Alex Sandro",
+    "position": "LB",
+    "nationality": "Brazil",
+    "rating": 86
+  },
+  {
+    "name": "Filipe Luis",
+    "position": "LB",
+    "nationality": "Brazil",
+    "rating": 83
+  },
+  {
+    "name": "Baines",
+    "position": "LB",
+    "nationality": "England",
+    "rating": 83
+  },
+  {
+    "name": "Evra",
+    "position": "LB",
+    "nationality": "France",
+    "rating": 87
+  },
+  {
+    "name": "Gaya",
+    "position": "LB",
+    "nationality": "Spain",
+    "rating": 82
+  },
+  {
+    "name": "Monreal",
+    "position": "LB",
+    "nationality": "Spain",
+    "rating": 82
+  },
+  {
+    "name": "Coentrao",
+    "position": "LB",
+    "nationality": "Portugal",
+    "rating": 84
+  },
+  {
+    "name": "Blind",
+    "position": "LB",
+    "nationality": "Netherlands",
+    "rating": 83
+  },
+  {
+    "name": "Young",
+    "position": "LB",
+    "nationality": "England",
+    "rating": 81
+  },
+  {
+    "name": "Maxwell",
+    "position": "LB",
+    "nationality": "Brazil",
+    "rating": 82
+  },
+  {
+    "name": "Shaw",
+    "position": "LB",
+    "nationality": "England",
+    "rating": 81
+  },
+  {
+    "name": "Kolarov",
+    "position": "LB",
+    "nationality": "Serbia",
+    "rating": 82
+  },
+  {
+    "name": "Digne",
+    "position": "LB",
+    "nationality": "France",
+    "rating": 83
+  },
+  {
+    "name": "Marcos Alonso",
+    "position": "LB",
+    "nationality": "Spain",
+    "rating": 82
+  },
+  {
+    "name": "Ashley Cole",
+    "position": "LB",
+    "nationality": "England",
+    "rating": 86
+  },
+  {
+    "name": "Abidal",
+    "position": "LB",
+    "nationality": "France",
+    "rating": 83
+  },
+  {
+    "name": "Riise",
+    "position": "LB",
+    "nationality": "Norway",
+    "rating": 82
+  },
+  {
+    "name": "Vertonghen",
+    "position": "LB",
+    "nationality": "Belgium",
+    "rating": 85
+  },
+  {
+    "name": "Roberto Carlos",
+    "position": "LB",
+    "nationality": "Brazil",
+    "rating": 89
+  },
+  {
+    "name": "Fuchs",
+    "position": "LB",
+    "nationality": "Austria",
+    "rating": 80
+  },
+  {
+    "name": "Telles",
+    "position": "LB",
+    "nationality": "Brazil",
+    "rating": 82
+  },
+  {
+    "name": "Grimaldo",
+    "position": "LB",
+    "nationality": "Spain",
+    "rating": 82
+  },
+  {
+    "name": "Robertson",
+    "position": "LB",
+    "nationality": "Scotland",
+    "rating": 87
+  },
+  {
+    "name": "Kurzawa",
+    "position": "LB",
+    "nationality": "France",
+    "rating": 80
+  },
+  {
+    "name": "Spinazzola",
+    "position": "LB",
+    "nationality": "Italy",
+    "rating": 81
+  },
+  {
+    "name": "Clichy",
+    "position": "LB",
+    "nationality": "France",
+    "rating": 82
+  },
+  {
+    "name": "Cristiano",
+    "position": "LW",
+    "nationality": "Portugal",
+    "rating": 94
+  },
+  {
+    "name": "Neymar",
+    "position": "LW",
+    "nationality": "Brazil",
+    "rating": 92
+  },
+  {
+    "name": "Hazard",
+    "position": "LW",
+    "nationality": "Belgium",
+    "rating": 91
+  },
+  {
+    "name": "Sanchez",
+    "position": "LW",
+    "nationality": "Chile",
+    "rating": 89
+  },
+  {
+    "name": "Ribery",
+    "position": "LW",
+    "nationality": "France",
+    "rating": 90
+  },
+  {
+    "name": "Coutinho",
+    "position": "LW",
+    "nationality": "Brazil",
+    "rating": 88
+  },
+  {
+    "name": "Douglas Costa",
+    "position": "LW",
+    "nationality": "Brazil",
+    "rating": 86
+  },
+  {
+    "name": "Payet",
+    "position": "LW",
+    "nationality": "France",
+    "rating": 86
+  },
+  {
+    "name": "Insigne",
+    "position": "LW",
+    "nationality": "Italy",
+    "rating": 87
+  },
+  {
+    "name": "Nani",
+    "position": "LW",
+    "nationality": "Portugal",
+    "rating": 86
+  },
+  {
+    "name": "Perisic",
+    "position": "LW",
+    "nationality": "Croatia",
+    "rating": 86
+  },
+  {
+    "name": "Carrasco",
+    "position": "LW",
+    "nationality": "Belgium",
+    "rating": 82
+  },
+  {
+    "name": "Depay",
+    "position": "LW",
+    "nationality": "Netherlands",
+    "rating": 84
+  },
+  {
+    "name": "El Shaarawy",
+    "position": "LW",
+    "nationality": "Italy",
+    "rating": 82
+  },
+  {
+    "name": "Coman",
+    "position": "LW",
+    "nationality": "France",
+    "rating": 85
+  },
+  {
+    "name": "Tadic",
+    "position": "LW",
+    "nationality": "Serbia",
+    "rating": 86
+  },
+  {
+    "name": "Sane",
+    "position": "LW",
+    "nationality": "Germany",
+    "rating": 86
+  },
+  {
+    "name": "Mane",
+    "position": "LW",
+    "nationality": "Senegal",
+    "rating": 89
+  },
+  {
+    "name": "Son",
+    "position": "LW",
+    "nationality": "South Korea",
+    "rating": 88
+  },
+  {
+    "name": "Lemar",
+    "position": "LW",
+    "nationality": "France",
+    "rating": 83
+  },
+  {
+    "name": "Arshavin",
+    "position": "LW",
+    "nationality": "Russia",
+    "rating": 84
+  },
+  {
+    "name": "Giggs",
+    "position": "LW",
+    "nationality": "Wales",
+    "rating": 85
+  },
+  {
+    "name": "Lavezzi",
+    "position": "LW",
+    "nationality": "Argentina",
+    "rating": 84
+  },
+  {
+    "name": "Kostic",
+    "position": "LW",
+    "nationality": "Serbia",
+    "rating": 83
+  },
+  {
+    "name": "Cheryshev",
+    "position": "LW",
+    "nationality": "Russia",
+    "rating": 79
+  },
+  {
+    "name": "Golovin",
+    "position": "LW",
+    "nationality": "Russia",
+    "rating": 82
+  },
+  {
+    "name": "Schurrle",
+    "position": "LW",
+    "nationality": "Germany",
+    "rating": 84
+  },
+  {
+    "name": "Arnautovic",
+    "position": "LW",
+    "nationality": "Austria",
+    "rating": 83
+  },
+  {
+    "name": "Rashford",
+    "position": "LW",
+    "nationality": "England",
+    "rating": 84
+  },
+  {
+    "name": "Guedes",
+    "position": "LW",
+    "nationality": "Portugal",
+    "rating": 83
+  },
+  {
+    "name": "Bernard",
+    "position": "LW",
+    "nationality": "Brazil",
+    "rating": 81
+  },
+  {
+    "name": "Allan Saint-Maximin",
+    "position": "LW",
+    "nationality": "France",
+    "rating": 80
+  },
+  {
+    "name": "Konoplyanka",
+    "position": "LW",
+    "nationality": "Ukraine",
+    "rating": 82
+  },
+  {
+    "name": "Zaha",
+    "position": "LW",
+    "nationality": "Ivory Coast",
+    "rating": 82
+  },
+  {
+    "name": "Gervinho",
+    "position": "LW",
+    "nationality": "Ivory Coast",
+    "rating": 82
+  },
+  {
+    "name": "Lahm",
+    "position": "RB",
+    "nationality": "Germany",
+    "rating": 89
+  },
+  {
+    "name": "Alves",
+    "position": "RB",
+    "nationality": "Brazil",
+    "rating": 89
+  },
+  {
+    "name": "Carvajal",
+    "position": "RB",
+    "nationality": "Spain",
+    "rating": 87
+  },
+  {
+    "name": "Azpilicueta",
+    "position": "RB",
+    "nationality": "Spain",
+    "rating": 86
+  },
+  {
+    "name": "Zabaleta",
+    "position": "RB",
+    "nationality": "Argentina",
+    "rating": 82
+  },
+  {
+    "name": "Lichtsteiner",
+    "position": "RB",
+    "nationality": "Switzerland",
+    "rating": 83
+  },
+  {
+    "name": "Coleman",
+    "position": "RB",
+    "nationality": "Wales",
+    "rating": 82
+  },
+  {
+    "name": "Juanfran",
+    "position": "RB",
+    "nationality": "Spain",
+    "rating": 82
+  },
+  {
+    "name": "Danilo",
+    "position": "RB",
+    "nationality": "Brazil",
+    "rating": 83
+  },
+  {
+    "name": "Ivanovic",
+    "position": "RB",
+    "nationality": "Serbia",
+    "rating": 85
+  },
+  {
+    "name": "Piszczek",
+    "position": "RB",
+    "nationality": "Poland",
+    "rating": 82
+  },
+  {
+    "name": "Srna",
+    "position": "RB",
+    "nationality": "Croatia",
+    "rating": 84
+  },
+  {
+    "name": "Florenzi",
+    "position": "RB",
+    "nationality": "Italy",
+    "rating": 82
+  },
+  {
+    "name": "Walker",
+    "position": "RB",
+    "nationality": "England",
+    "rating": 85
+  },
+  {
+    "name": "Roberto",
+    "position": "RB",
+    "nationality": "Spain",
+    "rating": 82
+  },
+  {
+    "name": "Maicon",
+    "position": "RB",
+    "nationality": "Brazil",
+    "rating": 87
+  },
+  {
+    "name": "Zanetti",
+    "position": "RB",
+    "nationality": "Argentina",
+    "rating": 85
+  },
+  {
+    "name": "Zambrotta",
+    "position": "RB",
+    "nationality": "Italy",
+    "rating": 86
+  },
+  {
+    "name": "Arbeloa",
+    "position": "RB",
+    "nationality": "Spain",
+    "rating": 81
+  },
+  {
+    "name": "Richards",
+    "position": "RB",
+    "nationality": "England",
+    "rating": 81
+  },
+  {
+    "name": "Valencia",
+    "position": "RB",
+    "nationality": "Ecuador",
+    "rating": 83
+  },
+  {
+    "name": "O'Shea",
+    "position": "RB",
+    "nationality": "Ireland",
+    "rating": 78
+  },
+  {
+    "name": "Bellerin",
+    "position": "RB",
+    "nationality": "Spain",
+    "rating": 83
+  },
+  {
+    "name": "Trippier",
+    "position": "RB",
+    "nationality": "England",
+    "rating": 84
+  },
+  {
+    "name": "Cancelo",
+    "position": "RB",
+    "nationality": "Portugal",
+    "rating": 86
+  },
+  {
+    "name": "Pavard",
+    "position": "RB",
+    "nationality": "France",
+    "rating": 84
+  },
+  {
+    "name": "Meunier",
+    "position": "RB",
+    "nationality": "Belgium",
+    "rating": 82
+  },
+  {
+    "name": "Hysaj",
+    "position": "RB",
+    "nationality": "Albania",
+    "rating": 81
+  },
+  {
+    "name": "Clyne",
+    "position": "RB",
+    "nationality": "England",
+    "rating": 82
+  },
+  {
+    "name": "Semedo",
+    "position": "RB",
+    "nationality": "Portugal",
+    "rating": 82
+  },
+  {
+    "name": "Moses",
+    "position": "RB",
+    "nationality": "Nigeria",
+    "rating": 81
+  },
+  {
+    "name": "Rafael",
+    "position": "RB",
+    "nationality": "Brazil",
+    "rating": 81
+  },
+  {
+    "name": "Fabio",
+    "position": "RB",
+    "nationality": "Brazil",
+    "rating": 78
+  },
+  {
+    "name": "Cuadrado",
+    "position": "RB",
+    "nationality": "Colombia",
+    "rating": 84
+  },
+  {
+    "name": "Gary Neville",
+    "position": "RB",
+    "nationality": "England",
+    "rating": 83
+  },
+  {
+    "name": "Messi",
+    "position": "RW",
+    "nationality": "Argentina",
+    "rating": 94
+  },
+  {
+    "name": "Robben",
+    "position": "RW",
+    "nationality": "Netherlands",
+    "rating": 91
+  },
+  {
+    "name": "Bale",
+    "position": "RW",
+    "nationality": "Wales",
+    "rating": 91
+  },
+  {
+    "name": "Di Maria",
+    "position": "RW",
+    "nationality": "Argentina",
+    "rating": 87
+  },
+  {
+    "name": "Hulk",
+    "position": "RW",
+    "nationality": "Brazil",
+    "rating": 84
+  },
+  {
+    "name": "Pedro",
+    "position": "RW",
+    "nationality": "Spain",
+    "rating": 87
+  },
+  {
+    "name": "Willian",
+    "position": "RW",
+    "nationality": "Brazil",
+    "rating": 85
+  },
+  {
+    "name": "Berardi",
+    "position": "RW",
+    "nationality": "Italy",
+    "rating": 82
+  },
+  {
+    "name": "Mahrez",
+    "position": "RW",
+    "nationality": "Algeria",
+    "rating": 86
+  },
+  {
+    "name": "Lucas Moura",
+    "position": "RW",
+    "nationality": "Brazil",
+    "rating": 82
+  },
+  {
+    "name": "Candreva",
+    "position": "RW",
+    "nationality": "Italy",
+    "rating": 82
+  },
+  {
+    "name": "Salah",
+    "position": "RW",
+    "nationality": "Egypt",
+    "rating": 90
+  },
+  {
+    "name": "Shaqiri",
+    "position": "RW",
+    "nationality": "Switzerland",
+    "rating": 84
+  },
+  {
+    "name": "Beckham",
+    "position": "RW",
+    "nationality": "England",
+    "rating": 85
+  },
+  {
+    "name": "Walcott",
+    "position": "RW",
+    "nationality": "England",
+    "rating": 82
+  },
+  {
+    "name": "Sterling",
+    "position": "RW",
+    "nationality": "England",
+    "rating": 88
+  },
+  {
+    "name": "Asensio",
+    "position": "RW",
+    "nationality": "Spain",
+    "rating": 85
+  },
+  {
+    "name": "Dembele",
+    "position": "RW",
+    "nationality": "Belgium",
+    "rating": 84
+  },
+  {
+    "name": "Callejon",
+    "position": "RW",
+    "nationality": "Spain",
+    "rating": 83
+  },
+  {
+    "name": "Deulofeu",
+    "position": "RW",
+    "nationality": "Spain",
+    "rating": 81
+  },
+  {
+    "name": "Yarmolenko",
+    "position": "RW",
+    "nationality": "Ukraine",
+    "rating": 83
+  },
+  {
+    "name": "Turan",
+    "position": "RW",
+    "nationality": "Turkey",
+    "rating": 84
+  },
+  {
+    "name": "Vela",
+    "position": "RW",
+    "nationality": "Mexico",
+    "rating": 84
+  },
+  {
+    "name": "Gnabry",
+    "position": "RW",
+    "nationality": "Germany",
+    "rating": 86
+  },
+  {
+    "name": "Quaresma",
+    "position": "RW",
+    "nationality": "Portugal",
+    "rating": 85
+  },
+  {
+    "name": "Berghuis",
+    "position": "RW",
+    "nationality": "Netherlands",
+    "rating": 82
+  },
+  {
+    "name": "Nasri",
+    "position": "RW",
+    "nationality": "France",
+    "rating": 86
+  },
+  {
+    "name": "Lamela",
+    "position": "RW",
+    "nationality": "Argentina",
+    "rating": 82
+  },
+  {
+    "name": "Joe Cole",
+    "position": "RW",
+    "nationality": "England",
+    "rating": 83
+  },
+  {
+    "name": "Jesus Navas",
+    "position": "RW",
+    "nationality": "Spain",
+    "rating": 84
+  },
+  {
+    "name": "Bellarabi",
+    "position": "RW",
+    "nationality": "Germany",
+    "rating": 81
+  },
+  {
+    "name": "Oxlade-Chamberlain",
+    "position": "RW",
+    "nationality": "England",
+    "rating": 81
+  },
+  {
+    "name": "Blaszczykowski",
+    "position": "RW",
+    "nationality": "Poland",
+    "rating": 82
+  },
+  {
+    "name": "Sarabia",
+    "position": "RW",
+    "nationality": "Spain",
+    "rating": 84
+  },
+  {
+    "name": "Thauvin",
+    "position": "RW",
+    "nationality": "France",
+    "rating": 83
+  },
+  {
+    "name": "Suarez",
+    "position": "ST",
+    "nationality": "Uruguay",
+    "rating": 91
+  },
+  {
+    "name": "Zlatan",
+    "position": "ST",
+    "nationality": "Sweden",
+    "rating": 90
+  },
+  {
+    "name": "Aguero",
+    "position": "ST",
+    "nationality": "Argentina",
+    "rating": 90
+  },
+  {
+    "name": "Lewandowski",
+    "position": "ST",
+    "nationality": "Poland",
+    "rating": 93
+  },
+  {
+    "name": "Benzema",
+    "position": "ST",
+    "nationality": "France",
+    "rating": 91
+  },
+  {
+    "name": "Higuain",
+    "position": "ST",
+    "nationality": "Argentina",
+    "rating": 88
+  },
+  {
+    "name": "Rooney",
+    "position": "ST",
+    "nationality": "England",
+    "rating": 89
+  },
+  {
+    "name": "Tevez",
+    "position": "ST",
+    "nationality": "Argentina",
+    "rating": 87
+  },
+  {
+    "name": "Cavani",
+    "position": "ST",
+    "nationality": "Uruguay",
+    "rating": 89
+  },
+  {
+    "name": "Diego Costa",
+    "position": "ST",
+    "nationality": "Spain",
+    "rating": 87
+  },
+  {
+    "name": "Aubameyang",
+    "position": "ST",
+    "nationality": "Gabon",
+    "rating": 88
+  },
+  {
+    "name": "Lacazette",
+    "position": "ST",
+    "nationality": "France",
+    "rating": 84
+  },
+  {
+    "name": "Griezmann",
+    "position": "ST",
+    "nationality": "France",
+    "rating": 89
+  },
+  {
+    "name": "Aduriz",
+    "position": "ST",
+    "nationality": "Spain",
+    "rating": 84
+  },
+  {
+    "name": "Kane",
+    "position": "ST",
+    "nationality": "England",
+    "rating": 89
+  },
+  {
+    "name": "Lukaku",
+    "position": "ST",
+    "nationality": "Belgium",
+    "rating": 86
+  },
+  {
+    "name": "Mandzukic",
+    "position": "ST",
+    "nationality": "Croatia",
+    "rating": 86
+  },
+  {
+    "name": "Giroud",
+    "position": "ST",
+    "nationality": "France",
+    "rating": 82
+  },
+  {
+    "name": "Chicharito",
+    "position": "ST",
+    "nationality": "Mexico",
+    "rating": 80
+  },
+  {
+    "name": "Falcao",
+    "position": "ST",
+    "nationality": "Colombia",
+    "rating": 89
+  },
+  {
+    "name": "RVP",
+    "position": "ST",
+    "nationality": "Netherlands",
+    "rating": 90
+  },
+  {
+    "name": "Villa",
+    "position": "ST",
+    "nationality": "Spain",
+    "rating": 90
+  },
+  {
+    "name": "Huntelaar",
+    "position": "ST",
+    "nationality": "Netherlands",
+    "rating": 84
+  },
+  {
+    "name": "Etoo",
+    "position": "ST",
+    "nationality": "Cameroon",
+    "rating": 90
+  },
+  {
+    "name": "Drogba",
+    "position": "ST",
+    "nationality": "Ivory Coast",
+    "rating": 91
+  },
+  {
+    "name": "Berbatov",
+    "position": "ST",
+    "nationality": "Bulgaria",
+    "rating": 86
+  },
+  {
+    "name": "Dzeko",
+    "position": "ST",
+    "nationality": "Bosnia and Herzegovina",
+    "rating": 84
+  },
+  {
+    "name": "Icardi",
+    "position": "ST",
+    "nationality": "Argentina",
+    "rating": 86
+  },
+  {
+    "name": "Totti",
+    "position": "ST",
+    "nationality": "Italy",
+    "rating": 89
+  },
+  {
+    "name": "Klose",
+    "position": "ST",
+    "nationality": "Germany",
+    "rating": 84
+  },
+  {
+    "name": "Fernando Torres",
+    "position": "ST",
+    "nationality": "Spain",
+    "rating": 90
+  },
+  {
+    "name": "Gameiro",
+    "position": "ST",
+    "nationality": "France",
+    "rating": 82
+  },
+  {
+    "name": "Balotelli",
+    "position": "ST",
+    "nationality": "Italy",
+    "rating": 82
+  },
+  {
+    "name": "Immobile",
+    "position": "ST",
+    "nationality": "Italy",
+    "rating": 86
+  },
+  {
+    "name": "Vardy",
+    "position": "ST",
+    "nationality": "England",
+    "rating": 84
+  },
+  {
+    "name": "Podolski",
+    "position": "ST",
+    "nationality": "Germany",
+    "rating": 84
+  },
+  {
+    "name": "Quaglierella",
+    "position": "ST",
+    "nationality": "Italy",
+    "rating": 82
+  },
+  {
+    "name": "Ben Yedder",
+    "position": "ST",
+    "nationality": "France",
+    "rating": 84
+  },
+  {
+    "name": "Martial",
+    "position": "ST",
+    "nationality": "France",
+    "rating": 83
+  },
+  {
+    "name": "Milik",
+    "position": "ST",
+    "nationality": "Poland",
+    "rating": 80
+  },
+  {
+    "name": "Di Natale",
+    "position": "ST",
+    "nationality": "Italy",
+    "rating": 84
+  },
+  {
+    "name": "Anelka",
+    "position": "ST",
+    "nationality": "France",
+    "rating": 85
+  },
+  {
+    "name": "Forlan",
+    "position": "ST",
+    "nationality": "Uruguay",
+    "rating": 88
+  },
+  {
+    "name": "Milito",
+    "position": "ST",
+    "nationality": "Argentina",
+    "rating": 84
+  },
+  {
+    "name": "Raul",
+    "position": "ST",
+    "nationality": "Spain",
+    "rating": 87
+  },
+  {
+    "name": "Dempsey",
+    "position": "ST",
+    "nationality": "USA",
+    "rating": 82
+  },
+  {
+    "name": "Del Piero",
+    "position": "ST",
+    "nationality": "Italy",
+    "rating": 87
+  },
+  {
+    "name": "Sturridge",
+    "position": "ST",
+    "nationality": "England",
+    "rating": 84
+  },
+  {
+    "name": "Pandev",
+    "position": "ST",
+    "nationality": "North Macedonia",
+    "rating": 82
+  },
+  {
+    "name": "Mario Gomez",
+    "position": "ST",
+    "nationality": "Germany",
+    "rating": 85
+  }
+]

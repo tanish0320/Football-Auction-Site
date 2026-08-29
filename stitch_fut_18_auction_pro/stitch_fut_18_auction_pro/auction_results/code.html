@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Auction Complete - Football Auction</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Source+Sans+3:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed-dim": "#00e63c",
+                      "outline-variant": "#3b4b38",
+                      "background": "#0c160a",
+                      "tertiary-fixed": "#ffdcbc",
+                      "on-surface-variant": "#b9ccb2",
+                      "on-surface": "#dae6d3",
+                      "surface-variant": "#2d382a",
+                      "surface-container-high": "#222d20",
+                      "inverse-surface": "#dae6d3",
+                      "surface-container": "#182216",
+                      "inverse-primary": "#006e17",
+                      "secondary-container": "#fecb00",
+                      "secondary": "#ffecc0",
+                      "outline": "#84967e",
+                      "on-secondary-fixed-variant": "#584400",
+                      "on-primary-container": "#007118",
+                      "surface": "#0c160a",
+                      "tertiary-fixed-dim": "#e8bf97",
+                      "on-error": "#690005",
+                      "tertiary": "#fff8f4",
+                      "surface-container-low": "#141e12",
+                      "on-secondary-container": "#6e5700",
+                      "surface-container-lowest": "#071106",
+                      "on-tertiary-fixed": "#2c1700",
+                      "on-primary-fixed": "#002203",
+                      "on-secondary": "#3d2f00",
+                      "on-background": "#dae6d3",
+                      "error-container": "#93000a",
+                      "on-primary-fixed-variant": "#00530f",
+                      "secondary-fixed": "#ffe08b",
+                      "secondary-fixed-dim": "#f1c100",
+                      "surface-tint": "#00e63c",
+                      "on-error-container": "#ffdad6",
+                      "inverse-on-surface": "#283326",
+                      "primary": "#ebffe3",
+                      "surface-container-highest": "#2d382a",
+                      "on-tertiary-container": "#795b3a",
+                      "on-tertiary-fixed-variant": "#5d4123",
+                      "primary-container": "#00ff44",
+                      "surface-dim": "#0c160a",
+                      "primary-fixed": "#72ff72",
+                      "error": "#ffb4ab",
+                      "on-primary": "#003908",
+                      "tertiary-container": "#ffd5ac",
+                      "on-secondary-fixed": "#241a00",
+                      "surface-bright": "#313c2e",
+                      "on-tertiary": "#442b0f"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "16px",
+                      "panel-gap": "2px",
+                      "margin-desktop": "32px",
+                      "unit": "4px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "display-lg": [
+                              "Oswald"
+                      ],
+                      "headline-lg-mobile": [
+                              "Oswald"
+                      ],
+                      "label-caps": [
+                              "Oswald"
+                      ],
+                      "body-lg": [
+                              "\"Source Sans 3\""
+                      ],
+                      "headline-xl": [
+                              "Oswald"
+                      ],
+                      "body-md": [
+                              "\"Source Sans 3\""
+                      ],
+                      "headline-lg": [
+                              "Oswald"
+                      ],
+                      "stat-value": [
+                              "Oswald"
+                      ]
+              },
+              "fontSize": {
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "80px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-caps": [
+                              "14px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-xl": [
+                              "48px",
+                              {
+                                      "lineHeight": "52px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "stat-value": [
+                              "28px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+            }
+          }
+        }
+    </script>
+<style>body {
+    background-color: theme("colors.background");
+    color: theme("colors.on-background");
+    overflow-x: hidden
+    }
+.pitch-bg {
+    background-image: linear-gradient(rgba(12, 22, 10, 0.85), rgba(12, 22, 10, 0.95)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuAOYjJRE1vwyvg-rZDZNGRCTeFXhroyGVUrflkBhJM4torlYKGpfoajBwpRjGnj8wYO-fPxTQaCLy206iusELsT3_5pvkRawhG0StKDgj3o3kK5iYrX3phPJ71hXdLDm60sLHIMq8ACaZQFhxp__wqvIpIJc8ivgTsQubkGRqPO-nK79EH_hMCC08BTeDAvGbWtKx9KHqQUtBVAzLlNam0TEfHcBwWCziasBuAUldCdwF1fICjbfHBx);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed
+    }
+.panel {
+    background: linear-gradient(180deg, theme("colors.surface-container-highest") 0%, theme("colors.surface-container") 100%);
+    border: 1px solid theme("colors.outline-variant")
+    }
+.bento-grid {
+    display: grid;
+    gap: theme("spacing.panel-gap");
+    grid-template-columns: repeat(12, 1fr)
+    }
+.clip-corner {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%)
+    }
+.stat-card-gold {
+    border-color: theme("colors.secondary-fixed-dim");
+    box-shadow: inset 0 0 20px rgba(241, 193, 0, 0.05)
+    }</style>
+</head>
+<body class="pitch-bg min-h-screen flex flex-col font-body-md" data-alt="A soft-focus, cinematic view of a modern football stadium pitch at night under floodlights. The grass is deeply textured and vibrant green, but heavily darkened and blurred to serve as an atmospheric background overlay. Dust motes catch the light. The overall mood is intense, high-stakes, and electric, typical of a late-2010s premium sports broadcast aesthetic.">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center px-margin-desktop py-4 w-full z-50 bg-surface dark:bg-surface border-b border-outline-variant bg-gradient-to-b from-surface-variant to-surface sticky top-0">
+<div class="flex items-center gap-4">
+<h1 class="font-display-lg text-headline-lg text-primary-fixed-dim italic tracking-tighter uppercase">FOOTBALL AUCTION</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps uppercase transition-transform active:scale-95 text-on-surface-variant hover:bg-surface-container-highest hover:text-primary-fixed-dim py-2 px-4" href="#">TRANSFER MARKET</a>
+<a class="font-label-caps text-label-caps uppercase transition-transform active:scale-95 text-primary-fixed-dim border-b-2 border-primary-fixed-dim py-2 px-4" href="#">MY CLUB</a>
+<a class="font-label-caps text-label-caps uppercase transition-transform active:scale-95 text-on-surface-variant hover:bg-surface-container-highest hover:text-primary-fixed-dim py-2 px-4" href="#">AUCTION ROOM</a>
+<a class="font-label-caps text-label-caps uppercase transition-transform active:scale-95 text-on-surface-variant hover:bg-surface-container-highest hover:text-primary-fixed-dim py-2 px-4" href="#">LEADERBOARD</a>
+</nav>
+<button class="font-label-caps text-label-caps text-secondary-fixed-dim hover:text-secondary-fixed transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">volume_up</span>
+<span class="hidden md:inline">MUSIC ON</span>
+</button>
+</header>
+<main class="flex-grow p-margin-mobile md:p-margin-desktop w-full max-w-[1600px] mx-auto flex flex-col gap-gutter">
+<!-- Header Banner -->
+<div class="panel p-6 flex flex-col md:flex-row justify-between items-end md:items-center w-full col-span-12 border-l-4 border-l-primary-fixed-dim clip-corner">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">END OF SEASON DRAFT</p>
+<h2 class="font-headline-xl text-headline-xl text-on-surface uppercase m-0">AUCTION COMPLETE</h2>
+</div>
+<div class="text-right mt-4 md:mt-0">
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">CLUB IDENTITY</p>
+<h3 class="font-headline-lg text-headline-lg text-primary-fixed-dim uppercase m-0">TANISH FC</h3>
+</div>
+</div>
+<div class="bento-grid h-full w-full flex-grow">
+<!-- Pitch / Squad Panel -->
+<div class="panel col-span-12 lg:col-span-8 p-6 flex flex-col min-h-[600px] relative overflow-hidden">
+<h4 class="font-label-caps text-label-caps text-on-surface-variant mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">sports_soccer</span> 
+                    SQUAD FORMATION: 4-3-3
+                </h4>
+<!-- Pitch Background -->
+<div class="absolute inset-0 top-14 left-6 right-6 bottom-6 border-2 border-outline-variant/30 opacity-20 pointer-events-none rounded-lg" style="background: repeating-linear-gradient(0deg, transparent, transparent 10%, rgba(255,255,255,0.03) 10%, rgba(255,255,255,0.03) 20%);">
+<!-- Center Circle -->
+<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32 border-2 border-outline-variant/50 rounded-full"></div>
+<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-2 h-2 bg-outline-variant/50 rounded-full"></div>
+<!-- Penalty Areas -->
+<div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-64 h-32 border-t-2 border-l-2 border-r-2 border-outline-variant/50"></div>
+<div class="absolute top-0 left-1/2 transform -translate-x-1/2 w-64 h-32 border-b-2 border-l-2 border-r-2 border-outline-variant/50"></div>
+</div>
+<!-- Squad Formation Grid -->
+<div class="relative flex-grow flex flex-col justify-between py-8 px-4 z-10">
+<!-- Attackers -->
+<div class="flex justify-around items-center w-full px-12">
+<!-- LW -->
+<div class="flex flex-col items-center gap-1 group cursor-pointer transition-transform hover:scale-105">
+<div class="w-16 h-20 bg-surface-container border border-secondary-fixed-dim stat-card-gold clip-corner flex flex-col items-center justify-center p-1 relative overflow-hidden">
+<span class="font-label-caps text-[10px] text-secondary-fixed-dim absolute top-1 left-1">92</span>
+<span class="font-label-caps text-[8px] text-on-surface-variant absolute top-1 right-1">LW</span>
+<img class="w-10 h-10 object-cover mt-2 filter contrast-125 rounded-full border border-surface-container-highest" data-alt="Close-up headshot of a dynamic football player (Vinícius Jr style) with an intense expression. Dramatic rim lighting from stadium floodlights. High-contrast, gritty broadcast aesthetic, dark background. The image should feel like a premium digital sports trading card portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLU_2z9cn6wWj7RhR-CBNT5tW-OrVehQtVE1a1K0F9MRqHdD37mWAG5tLGQkre0Ym_AkF3wIdILfjFbKgVcSn6IN8ADwbfJFWmVw0xgcJto7H9XD7jjsUujFG2K6OtHxAIijKsJbGghA1gATAe5WqqC7QQDYWsMp3B_hVVRXb1-o_bKT0c4Nq6amAdqHu0uzuNxSbwbY3lta8niN04HuaP7BgCpR3Ii-vgLIA2QXX-8M0CLd149iXO"/>
+<span class="font-label-caps text-[9px] text-on-surface mt-1 truncate w-full text-center">VINÍCIUS JR</span>
+</div>
+<div class="bg-primary-fixed-dim/20 px-2 py-0.5 border border-primary-fixed-dim/50 rounded">
+<span class="font-label-caps text-[10px] text-primary-fixed-dim">₹43 CR</span>
+</div>
+</div>
+<!-- ST -->
+<div class="flex flex-col items-center gap-1 group cursor-pointer transition-transform hover:scale-105">
+<div class="w-16 h-20 bg-surface-container border border-outline-variant clip-corner flex flex-col items-center justify-center p-1 relative overflow-hidden">
+<span class="font-label-caps text-[10px] text-on-surface absolute top-1 left-1">86</span>
+<span class="font-label-caps text-[8px] text-on-surface-variant absolute top-1 right-1">ST</span>
+<img class="w-10 h-10 object-cover mt-2 filter contrast-125 rounded-full border border-surface-container-highest" data-alt="Close-up headshot of a focused football striker (Gabriel Jesus style). Dramatic rim lighting from stadium floodlights. High-contrast, gritty broadcast aesthetic, dark background. The image should feel like a premium digital sports trading card portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSRZZl35xEMSV6Nd_OXRhjN6b-DEWDU7uNXX9c2daMpliyLmfgusKoUrsDDfuPyPtPupIP0tdtGftZZIdnBf6bZJh9L2zNZtHxY7DZBienT7saOuCKpoWhM4N0mEvyVaC9Bg385ABEw5I91_VRKAblhBsse-UpFkUiOU_yykmQ18wzvghFnnXf9C1J_gDSq5sMwfg2p2aXo_H6vwzcIW2EsaS0c9y0N_rVq2Dm7bO-iwcVUSQ70ZI8"/>
+<span class="font-label-caps text-[9px] text-on-surface mt-1 truncate w-full text-center">G. JESUS</span>
+</div>
+<div class="bg-surface-variant px-2 py-0.5 border border-outline-variant rounded">
+<span class="font-label-caps text-[10px] text-on-surface-variant">₹8 CR</span>
+</div>
+</div>
+<!-- RW -->
+<div class="flex flex-col items-center gap-1 group cursor-pointer transition-transform hover:scale-105">
+<div class="w-16 h-20 bg-surface-container border border-outline-variant clip-corner flex flex-col items-center justify-center p-1 relative overflow-hidden">
+<span class="font-label-caps text-[10px] text-on-surface absolute top-1 left-1">89</span>
+<span class="font-label-caps text-[8px] text-on-surface-variant absolute top-1 right-1">RW</span>
+<img class="w-10 h-10 object-cover mt-2 filter contrast-125 rounded-full border border-surface-container-highest" data-alt="Close-up headshot of a fast football winger. Dramatic rim lighting from stadium floodlights. High-contrast, gritty broadcast aesthetic, dark background. The image should feel like a premium digital sports trading card portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqha3ESM66I0khdUrWJMsIFRyV4u_G2YheTU41olP66vX_wJzfve7z3BQK_OCeuvrvTmNWgfOnP5Kl4Fld1aSnkRYSkuya20VlzxF4yo7jYxxelv3NkIAj0I2fd8V8R9nXo2RFDipQDezfHZe8WkgWRAeIbKzwPvYlHhFgKaztgK6k6UVEE6ghvPfy_lTcopA4kit8MhxF7Hhgg_VE7Hhrtow3OJdOI8GwpknLdjNdU5rirOzQd_e2"/>
+<span class="font-label-caps text-[9px] text-on-surface mt-1 truncate w-full text-center">SAKA</span>
+</div>
+<div class="bg-surface-variant px-2 py-0.5 border border-outline-variant rounded">
+<span class="font-label-caps text-[10px] text-on-surface-variant">₹22 CR</span>
+</div>
+</div>
+</div>
+<!-- Midfielders -->
+<div class="flex justify-around items-center w-full px-20">
+<!-- CM -->
+<div class="flex flex-col items-center gap-1 group cursor-pointer transition-transform hover:scale-105">
+<div class="w-16 h-20 bg-surface-container border border-outline-variant clip-corner flex flex-col items-center justify-center p-1 relative overflow-hidden">
+<span class="font-label-caps text-[10px] text-on-surface absolute top-1 left-1">85</span>
+<span class="font-label-caps text-[8px] text-on-surface-variant absolute top-1 right-1">CM</span>
+<div class="w-10 h-10 mt-2 bg-surface-container-highest rounded-full border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant text-[20px]">person</span>
+</div>
+<span class="font-label-caps text-[9px] text-on-surface mt-1 truncate w-full text-center">ENZO</span>
+</div>
+</div>
+<!-- CDM -->
+<div class="flex flex-col items-center gap-1 group cursor-pointer transition-transform hover:scale-105 mt-8">
+<div class="w-16 h-20 bg-surface-container border border-secondary-fixed-dim stat-card-gold clip-corner flex flex-col items-center justify-center p-1 relative overflow-hidden">
+<span class="font-label-caps text-[10px] text-secondary-fixed-dim absolute top-1 left-1">90</span>
+<span class="font-label-caps text-[8px] text-on-surface-variant absolute top-1 right-1">CDM</span>
+<div class="w-10 h-10 mt-2 bg-surface-container-highest rounded-full border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary-fixed-dim text-[20px]">person</span>
+</div>
+<span class="font-label-caps text-[9px] text-on-surface mt-1 truncate w-full text-center">RODRI</span>
+</div>
+</div>
+<!-- CM -->
+<div class="flex flex-col items-center gap-1 group cursor-pointer transition-transform hover:scale-105">
+<div class="w-16 h-20 bg-surface-container border border-outline-variant clip-corner flex flex-col items-center justify-center p-1 relative overflow-hidden">
+<span class="font-label-caps text-[10px] text-on-surface absolute top-1 left-1">87</span>
+<span class="font-label-caps text-[8px] text-on-surface-variant absolute top-1 right-1">CM</span>
+<div class="w-10 h-10 mt-2 bg-surface-container-highest rounded-full border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant text-[20px]">person</span>
+</div>
+<span class="font-label-caps text-[9px] text-on-surface mt-1 truncate w-full text-center">MAC ALLISTER</span>
+</div>
+</div>
+</div>
+<!-- Defenders -->
+<div class="flex justify-around items-center w-full px-4">
+<!-- LB -->
+<div class="flex flex-col items-center gap-1 group cursor-pointer transition-transform hover:scale-105">
+<div class="w-16 h-20 bg-surface-container border border-outline-variant clip-corner flex flex-col items-center justify-center p-1 relative overflow-hidden">
+<span class="font-label-caps text-[10px] text-on-surface absolute top-1 left-1">84</span>
+<span class="font-label-caps text-[8px] text-on-surface-variant absolute top-1 right-1">LB</span>
+<div class="w-10 h-10 mt-2 bg-surface-container-highest rounded-full border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant text-[20px]">person</span>
+</div>
+<span class="font-label-caps text-[9px] text-on-surface mt-1 truncate w-full text-center">UDOGIE</span>
+</div>
+</div>
+<!-- CB -->
+<div class="flex flex-col items-center gap-1 group cursor-pointer transition-transform hover:scale-105 mt-4">
+<div class="w-16 h-20 bg-surface-container border border-outline-variant clip-corner flex flex-col items-center justify-center p-1 relative overflow-hidden">
+<span class="font-label-caps text-[10px] text-on-surface absolute top-1 left-1">88</span>
+<span class="font-label-caps text-[8px] text-on-surface-variant absolute top-1 right-1">CB</span>
+<div class="w-10 h-10 mt-2 bg-surface-container-highest rounded-full border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant text-[20px]">person</span>
+</div>
+<span class="font-label-caps text-[9px] text-on-surface mt-1 truncate w-full text-center">SALIBA</span>
+</div>
+</div>
+<!-- CB -->
+<div class="flex flex-col items-center gap-1 group cursor-pointer transition-transform hover:scale-105 mt-4">
+<div class="w-16 h-20 bg-surface-container border border-outline-variant clip-corner flex flex-col items-center justify-center p-1 relative overflow-hidden">
+<span class="font-label-caps text-[10px] text-on-surface absolute top-1 left-1">86</span>
+<span class="font-label-caps text-[8px] text-on-surface-variant absolute top-1 right-1">CB</span>
+<div class="w-10 h-10 mt-2 bg-surface-container-highest rounded-full border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant text-[20px]">person</span>
+</div>
+<span class="font-label-caps text-[9px] text-on-surface mt-1 truncate w-full text-center">GABRIEL</span>
+</div>
+</div>
+<!-- RB -->
+<div class="flex flex-col items-center gap-1 group cursor-pointer transition-transform hover:scale-105">
+<div class="w-16 h-20 bg-surface-container border border-outline-variant clip-corner flex flex-col items-center justify-center p-1 relative overflow-hidden">
+<span class="font-label-caps text-[10px] text-on-surface absolute top-1 left-1">85</span>
+<span class="font-label-caps text-[8px] text-on-surface-variant absolute top-1 right-1">RB</span>
+<div class="w-10 h-10 mt-2 bg-surface-container-highest rounded-full border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant text-[20px]">person</span>
+</div>
+<span class="font-label-caps text-[9px] text-on-surface mt-1 truncate w-full text-center">PORRO</span>
+</div>
+</div>
+</div>
+<!-- Goalkeeper -->
+<div class="flex justify-center items-center w-full mt-2">
+<div class="flex flex-col items-center gap-1 group cursor-pointer transition-transform hover:scale-105">
+<div class="w-16 h-20 bg-surface-container border border-outline-variant clip-corner flex flex-col items-center justify-center p-1 relative overflow-hidden">
+<span class="font-label-caps text-[10px] text-on-surface absolute top-1 left-1">89</span>
+<span class="font-label-caps text-[8px] text-on-surface-variant absolute top-1 right-1">GK</span>
+<div class="w-10 h-10 mt-2 bg-surface-container-highest rounded-full border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant text-[20px]">person</span>
+</div>
+<span class="font-label-caps text-[9px] text-on-surface mt-1 truncate w-full text-center">ALISSON</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Stats & Leaderboard Sidebar -->
+<div class="col-span-12 lg:col-span-4 flex flex-col gap-panel-gap h-full">
+<!-- Key Stats Highlight -->
+<div class="panel p-6 flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">monitoring</span> 
+                        AUCTION HIGHLIGHTS
+                    </h4>
+<div class="bg-surface-container-low border border-outline-variant p-4 clip-corner flex items-center gap-4 relative overflow-hidden">
+<div class="absolute right-0 top-0 bottom-0 w-1/3 bg-gradient-to-l from-primary-fixed-dim/10 to-transparent pointer-events-none"></div>
+<div class="w-12 h-12 rounded-full bg-primary-fixed-dim/20 flex items-center justify-center border border-primary-fixed-dim border-opacity-30">
+<span class="material-symbols-outlined text-primary-fixed-dim">workspace_premium</span>
+</div>
+<div class="flex flex-col z-10">
+<span class="font-label-caps text-[12px] text-on-surface-variant">MOST EXPENSIVE</span>
+<span class="font-stat-value text-[20px] text-on-surface uppercase">VINÍCIUS JR</span>
+<span class="font-label-caps text-label-caps text-primary-fixed-dim">₹43 CR</span>
+</div>
+</div>
+<div class="bg-surface-container-low border border-outline-variant p-4 clip-corner flex items-center gap-4 relative overflow-hidden">
+<div class="absolute right-0 top-0 bottom-0 w-1/3 bg-gradient-to-l from-secondary-fixed-dim/10 to-transparent pointer-events-none"></div>
+<div class="w-12 h-12 rounded-full bg-secondary-fixed-dim/20 flex items-center justify-center border border-secondary-fixed-dim border-opacity-30">
+<span class="material-symbols-outlined text-secondary-fixed-dim">sell</span>
+</div>
+<div class="flex flex-col z-10">
+<span class="font-label-caps text-[12px] text-on-surface-variant">BEST BARGAIN</span>
+<span class="font-stat-value text-[20px] text-on-surface uppercase">G. JESUS</span>
+<span class="font-label-caps text-label-caps text-secondary-fixed-dim">₹8 CR</span>
+</div>
+</div>
+</div>
+<!-- Budget Summary -->
+<div class="panel p-6 flex flex-col flex-grow">
+<h4 class="font-label-caps text-label-caps text-on-surface-variant flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-[16px]">account_balance_wallet</span> 
+                        BUDGET SUMMARY
+                    </h4>
+<div class="flex justify-between items-end mb-2">
+<span class="font-label-caps text-on-surface-variant">TOTAL PURSE</span>
+<span class="font-stat-value text-[24px] text-on-surface">₹150 CR</span>
+</div>
+<div class="flex justify-between items-end mb-4">
+<span class="font-label-caps text-on-surface-variant">TOTAL SPENT</span>
+<span class="font-stat-value text-[24px] text-error">₹138 CR</span>
+</div>
+<!-- Segmented Progress Bar -->
+<div class="w-full h-3 bg-surface-container-lowest border border-outline-variant flex mb-2 relative overflow-hidden">
+<!-- Segments overlay -->
+<div class="absolute inset-0 z-10 flex w-full">
+<div class="w-1/10 h-full border-r border-background/50"></div>
+<div class="w-1/10 h-full border-r border-background/50"></div>
+<div class="w-1/10 h-full border-r border-background/50"></div>
+<div class="w-1/10 h-full border-r border-background/50"></div>
+<div class="w-1/10 h-full border-r border-background/50"></div>
+<div class="w-1/10 h-full border-r border-background/50"></div>
+<div class="w-1/10 h-full border-r border-background/50"></div>
+<div class="w-1/10 h-full border-r border-background/50"></div>
+<div class="w-1/10 h-full border-r border-background/50"></div>
+<div class="w-1/10 h-full"></div>
+</div>
+<!-- Fill -->
+<div class="h-full bg-error" style="width: 92%;"></div>
+</div>
+<div class="flex justify-between w-full">
+<span class="font-label-caps text-[10px] text-on-surface-variant">REMAINING</span>
+<span class="font-label-caps text-[12px] text-primary-fixed-dim font-bold">₹12 CR</span>
+</div>
+<div class="mt-auto pt-6">
+<button class="w-full bg-primary-fixed-dim text-on-primary-fixed font-label-caps text-label-caps py-3 clip-corner uppercase hover:bg-primary-fixed transition-colors flex justify-center items-center gap-2 font-bold tracking-wider">
+                            VIEW FULL LEADERBOARD <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="fixed bottom-0 w-full flex justify-between items-center px-margin-desktop h-12 z-50 bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-primary-fixed-dim/30 bg-black/80 backdrop-blur-sm">
+<span class="font-label-caps text-label-caps tracking-[0.2em] text-primary-fixed-dim animate-pulse">PRESS ENTER TO CONTINUE</span>
+<div class="flex gap-8">
+<span class="font-label-caps text-label-caps tracking-[0.2em] text-secondary-fixed-dim">BUDGET: £150,000,000</span>
+<span class="font-label-caps text-label-caps tracking-[0.2em] text-secondary-fixed-dim">REMAINING: 4h 12m</span>
+</div>
+</footer>
+</body></html>

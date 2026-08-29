@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .bg-noise {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+  }
+  
+  .clip-corner {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%);
+  }
+
+  .clip-corner-sm {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%);
+  }
+
+  .clip-button {
+    clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+  }
+
+  .bento-panel {
+    background: linear-gradient(180deg, #222d3a 0%, #1a222d 100%);
+    border: 1px solid #2a3544;
+    border-radius: 2px;
+  }
+
+  .player-card-gold {
+    background: linear-gradient(135deg, #f1c100 0%, #9e7a00 40%, #443500 100%);
+    color: #fff6d6;
+    border: 2px solid #ffe08b;
+    box-shadow: 0 10px 30px rgba(241, 193, 0, 0.25), inset 0 0 15px rgba(255, 255, 255, 0.2);
+  }
+
+  .player-card-silver {
+    background: linear-gradient(135deg, #b0bec5 0%, #546e7a 50%, #263238 100%);
+    color: #eceff1;
+    border: 2px solid #cfd8dc;
+    box-shadow: 0 10px 30px rgba(176, 190, 197, 0.25);
+  }
+
+  .player-card-special {
+    background: linear-gradient(135deg, #00e63c 0%, #007118 50%, #002203 100%);
+    color: #ebffe3;
+    border: 2px solid #72ff72;
+    box-shadow: 0 10px 35px rgba(0, 230, 60, 0.35);
+  }
+
+  .stat-fill {
+    background: repeating-linear-gradient(90deg, transparent, transparent 2px, #00e63c 2px, #00e63c 4px);
+  }
+
+  .pulse-red {
+    animation: pulse-red-anim 1s infinite alternate;
+  }
+}
+
+@keyframes pulse-red-anim {
+  from { color: #ffb4ab; text-shadow: 0 0 10px rgba(255,180,171,0.5); }
+  to { color: #ff2a2a; text-shadow: 0 0 15px rgba(255,0,0,0.8); }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #071106;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a3544;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00e63c;
+}
