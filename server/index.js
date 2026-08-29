@@ -21,6 +21,11 @@ const io = new Server(httpServer, {
   }
 });
 
+// Production Health Endpoint
+app.get('/health', (req, res) => {
+  res.status(200).json({ status: 'ok' });
+});
+
 // Load player database
 const playersFilePath = path.join(__dirname, '../src/data/players.json');
 let playersPool = [];
@@ -223,7 +228,6 @@ io.on('connection', (socket) => {
       return socket.emit('bid-error', { message: 'YOU ARE ALREADY THE HIGHEST BIDDER' });
     }
 
-    // Previous bidder outbid notice
     const previousBidder = room.currentBidder;
 
     // Accept bid
@@ -298,13 +302,11 @@ io.on('connection', (socket) => {
 function startNextPlayerAuction(room) {
   if (room.timerInterval) clearInterval(room.timerInterval);
 
-  // Check if player deck exhausted or room complete
   if (room.currentPlayerIndex >= room.playerDeck.length) {
     finishAuction(room);
     return;
   }
 
-  // Check if all participants' squads are filled
   const allFull = room.participants.every(p => p.squad.length >= room.settings.squadSize);
   if (allFull) {
     finishAuction(room);
@@ -367,7 +369,6 @@ function handlePlayerSold(room) {
     room: sanitizeRoom(room)
   });
 
-  // Wait 4 seconds before starting next player reveal
   setTimeout(() => {
     room.currentPlayerIndex++;
     startNextPlayerAuction(room);
@@ -400,7 +401,25 @@ function sanitizeRoom(room) {
   };
 }
 
+// SERVE PRODUCTION VITE DIST FOLDER + SPA FALLBACK
+const distPath = path.join(__dirname, '../dist');
+if (fs.existsSync(distPath)) {
+  console.log(`[Server] Serving production Vite build from ${distPath}`);
+  app.use(express.static(distPath));
+
+  app.get('*', (req, res, next) => {
+    if (req.path.startsWith('/api') || req.path.startsWith('/health') || req.path.startsWith('/socket.io')) {
+      return next();
+    }
+    res.sendFile(path.join(distPath, 'index.html'));
+  });
+} else {
+  console.log('[Server] No dist folder found. Running in API-only dev mode.');
+}
+
 const PORT = process.env.PORT || 3000;
-httpServer.listen(PORT, () => {
-  console.log(`[Server] FIFA 18 Auction Server running on http://localhost:${PORT}`);
+const HOST = '0.0.0.0';
+
+httpServer.listen(PORT, HOST, () => {
+  console.log(`[Server] FIFA 18 Auction Server running on http://${HOST}:${PORT}`);
 });

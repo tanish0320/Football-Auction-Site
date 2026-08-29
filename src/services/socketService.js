@@ -7,18 +7,26 @@ class SocketService {
 
   connect() {
     if (!this.socket) {
-      this.socket = io(window.location.origin, {
+      // Connect to configured VITE_SERVER_URL or current domain origin in production
+      const targetUrl = import.meta.env.VITE_SERVER_URL || (typeof window !== 'undefined' ? window.location.origin : 'http://localhost:3000');
+
+      this.socket = io(targetUrl, {
         reconnection: true,
-        reconnectionAttempts: 10,
-        reconnectionDelay: 1000
+        reconnectionAttempts: 15,
+        reconnectionDelay: 1000,
+        transports: ['websocket', 'polling']
       });
 
       this.socket.on('connect', () => {
-        console.log('[SocketClient] Connected with ID:', this.socket.id);
+        console.log('[SocketClient] Connected to server:', this.socket.id);
       });
 
-      this.socket.on('disconnect', () => {
-        console.log('[SocketClient] Disconnected');
+      this.socket.on('disconnect', (reason) => {
+        console.log('[SocketClient] Disconnected:', reason);
+      });
+
+      this.socket.on('connect_error', (error) => {
+        console.warn('[SocketClient] Connection error:', error);
       });
     }
     return this.socket;
