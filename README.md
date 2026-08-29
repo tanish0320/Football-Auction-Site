@@ -2,11 +2,14 @@
 
 > A realtime, multi-device football player auction market and party game built for private groups of friends. Inspired by **EA Sports FIFA 18**, **Ultimate Team**, and **live transfer deadline days**.
 
+[![Live App on Render](https://img.shields.io/badge/Live_App-https%3A%2F%2Ffootball--auction--site.onrender.com-00e63c?style=for-the-badge&logo=render&logoColor=black)](https://football-auction-site.onrender.com)
 ![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![React](https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-4.7-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-0.168-black?style=for-the-badge&logo=three.js&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-0.185-black?style=for-the-badge&logo=three.js&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+🌐 **Live Application URL**: [https://football-auction-site.onrender.com](https://football-auction-site.onrender.com)
 
 ---
 
@@ -49,31 +52,28 @@
 - **Frontend**: React 18, Vite, Framer Motion, Three.js, Canvas-Confetti, Tailwind CSS
 - **Backend**: Node.js, Express, Socket.IO
 - **Data**: 408 Position PDF Enriched JSON Database
+- **Hosting**: Render (Web Service)
 
 ---
 
 ## 🚀 Quick Start
 
-### 1. Installation
+### Live App
+Access the deployed app at: **[https://football-auction-site.onrender.com](https://football-auction-site.onrender.com)**
+
+### Local Development
 ```bash
-# Clone repository
+# 1. Clone repository
 git clone https://github.com/tanish0320/Football-Auction-Site.git
 cd Football-Auction-Site
 
-# Install dependencies
+# 2. Install dependencies
 npm install
-```
 
-### 2. Run Backend Server
-```bash
-node server/index.js
-# Backend starts on http://localhost:3000
-```
-
-### 3. Run Frontend Dev Server
-```bash
-npm run dev
-# Frontend starts on http://localhost:5173
+# 3. Build & Run Production Server locally
+npm run build
+npm start
+# Opens on http://localhost:3000
 ```
 
 ---
