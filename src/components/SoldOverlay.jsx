@@ -3,10 +3,14 @@ import { motion } from 'framer-motion';
 import confetti from 'canvas-confetti';
 import { audioService } from '../services/audioService';
 
-export const SoldOverlay = ({ soldRecord }) => {
-  if (!soldRecord) return null;
+export const SoldOverlay = ({ soldRecord, soldInfo, isUnsold: isUnsoldProp }) => {
+  const activeRecord = soldRecord || soldInfo || null;
+  if (!activeRecord) return null;
 
-  const { player, status, winner, winningBid } = soldRecord;
+  const player = activeRecord.player || {};
+  const status = activeRecord.status || (isUnsoldProp ? 'UNSOLD' : 'SOLD');
+  const winner = activeRecord.winner || null;
+  const winningBid = activeRecord.winningBid || 0;
   const isSold = status === 'SOLD' && winner;
 
   useEffect(() => {
@@ -45,17 +49,17 @@ export const SoldOverlay = ({ soldRecord }) => {
 
         {/* Player Name */}
         <h3 className="font-headline-xl text-3xl text-on-surface uppercase italic mt-3">
-          {player?.name || 'PLAYER'}
+          {player.name || 'PLAYER'}
         </h3>
 
         {/* Winner & Price Info */}
-        {isSold ? (
+        {isSold && winner ? (
           <div className="mt-4 p-4 bg-surface-container-high border border-primary-fixed-dim/50 clip-corner-sm">
             <span className="font-label-caps text-xs text-on-surface-variant uppercase tracking-widest block mb-1">
               WINNING MANAGER & PRICE
             </span>
             <div className="font-display-lg text-4xl text-secondary-fixed-dim uppercase tracking-wider">
-              {winner.name}
+              {winner.name || 'Manager'}
             </div>
             <div className="font-stat-value text-3xl text-primary-fixed-dim mt-1">
               ₹{winningBid} CR

@@ -5,7 +5,6 @@ import { AuctionTimer } from './AuctionTimer';
 import { BidPanel } from './BidPanel';
 import { BidHistory } from './BidHistory';
 import { ParticipantBar } from './ParticipantBar';
-import { PlayerReveal } from './PlayerReveal';
 import { PlayerProfileOverlay } from './PlayerProfileOverlay';
 import { SoldOverlay } from './SoldOverlay';
 
@@ -32,7 +31,7 @@ export const LiveAuction = ({
   const minIncrement = activeRoom.settings?.bidIncrement || 1;
   const lotIndex = (activeRoom.currentPlayerIndex || 0) + 1;
   const totalLots = activeRoom.totalPlayers || activeRoom.playerDeck?.length || 408;
-  const isSold = activeRoom.status === 'SOLD' || activeRoom.status === 'UNSHORT';
+  const isSold = activeRoom.status === 'SOLD' || activeRoom.status === 'UNSOLD';
 
   return (
     <div className="flex-grow flex flex-col justify-between p-margin-mobile md:p-margin-desktop relative z-10 w-full h-full select-none overflow-x-hidden">
@@ -40,6 +39,7 @@ export const LiveAuction = ({
       <AnimatePresence>
         {isSold && activeRoom.soldHistory && activeRoom.soldHistory.length > 0 && (
           <SoldOverlay 
+            soldRecord={activeRoom.soldHistory[activeRoom.soldHistory.length - 1]}
             soldInfo={activeRoom.soldHistory[activeRoom.soldHistory.length - 1]}
             isUnsold={activeRoom.status === 'UNSOLD'}
           />
@@ -79,6 +79,7 @@ export const LiveAuction = ({
 
         {/* Server-Authoritative Timer */}
         <AuctionTimer 
+          timer={timer}
           timerSeconds={timer}
           isPaused={activeRoom.status === 'PAUSED'}
         />
@@ -93,7 +94,10 @@ export const LiveAuction = ({
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center justify-between max-w-7xl mx-auto w-full my-auto py-2">
         {/* Left Column: Live Bid Feed (lg:col-span-3) */}
         <div className="lg:col-span-3 w-full flex flex-col gap-4 order-2 lg:order-1 flex-shrink-0">
-          <BidHistory bids={activeRoom.bidHistory || []} />
+          <BidHistory 
+            bidHistory={activeRoom.bidHistory || []} 
+            bids={activeRoom.bidHistory || []}
+          />
         </div>
 
         {/* Center Column: Dedicated Stable Player Stage (lg:col-span-5) */}
@@ -134,6 +138,8 @@ export const LiveAuction = ({
       <div className="w-full max-w-7xl mx-auto mt-4">
         <ParticipantBar 
           participants={participants}
+          startingBudget={activeRoom.settings?.startingBudget || 100}
+          currentBidderId={currentBidder?.id}
           currentUserName={userName}
         />
       </div>

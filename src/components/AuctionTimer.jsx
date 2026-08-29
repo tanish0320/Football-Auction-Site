@@ -1,22 +1,23 @@
 import React, { useEffect } from 'react';
 import { audioService } from '../services/audioService';
 
-export const AuctionTimer = ({ timer }) => {
-  const isUrgent = timer <= 5;
-  const isCritical = timer <= 3;
+export const AuctionTimer = ({ timer, timerSeconds, isPaused }) => {
+  const currentTimer = typeof timer === 'number' ? timer : (typeof timerSeconds === 'number' ? timerSeconds : 15);
+  const isUrgent = currentTimer <= 5;
+  const isCritical = currentTimer <= 3;
 
   useEffect(() => {
-    if (timer > 0 && timer <= 5) {
-      audioService.playCountdownBeep(timer <= 3);
+    if (currentTimer > 0 && currentTimer <= 5) {
+      audioService.playCountdownBeep(currentTimer <= 3);
     }
-  }, [timer]);
+  }, [currentTimer]);
 
-  const formattedTime = `00:${timer < 10 ? '0' : ''}${timer}`;
+  const formattedTime = `00:${currentTimer < 10 ? '0' : ''}${currentTimer}`;
 
   return (
     <div className="flex flex-col items-center select-none">
       <span className="font-label-caps text-[10px] text-on-surface-variant uppercase tracking-widest">
-        TIME REMAINING
+        {isPaused ? 'TIMER PAUSED' : 'TIME REMAINING'}
       </span>
       <div 
         className={`font-stat-value text-3xl md:text-4xl transition-all duration-200 ${
