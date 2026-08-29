@@ -8,6 +8,7 @@ import { HowToPlayModal } from './components/HowToPlayModal';
 import { AuctionLobby } from './components/AuctionLobby';
 import { LiveAuction } from './components/LiveAuction';
 import { ResultsScreen } from './components/ResultsScreen';
+import { ErrorBoundary } from './components/ErrorBoundary';
 import { socketService } from './services/socketService';
 import { audioService } from './services/audioService';
 
@@ -58,7 +59,7 @@ export default function App() {
 
       audioService.playBid();
 
-      if (previousBidderId && previousBidderId === socket.id && currentBidder.id !== socket.id) {
+      if (previousBidderId && socketId && previousBidderId === socketId && currentBidder?.id !== socketId) {
         audioService.playOutbid();
       }
     });
@@ -76,7 +77,7 @@ export default function App() {
     return () => {
       socketService.removeAllListeners();
     };
-  }, []);
+  }, [socketId]);
 
   // Initialize Audio context on first user interaction anywhere
   useEffect(() => {
@@ -146,42 +147,44 @@ export default function App() {
         roomCode={room?.code}
       />
 
-      {/* Main Screen Views */}
+      {/* Main Screen Views with ErrorBoundary Safety */}
       <main className="flex-1 relative z-10 flex flex-col overflow-hidden">
-        {currentScreen === 'MAIN_MENU' && (
-          <MainMenu 
-            onCreateAuction={() => setActiveModal('CREATE_AUCTION')}
-            onJoinAuction={() => setActiveModal('JOIN_AUCTION')}
-            onHowToPlay={() => setActiveModal('HOW_TO_PLAY')}
-          />
-        )}
+        <ErrorBoundary onReset={() => setCurrentScreen('MAIN_MENU')}>
+          {currentScreen === 'MAIN_MENU' && (
+            <MainMenu 
+              onCreateAuction={() => setActiveModal('CREATE_AUCTION')}
+              onJoinAuction={() => setActiveModal('JOIN_AUCTION')}
+              onHowToPlay={() => setActiveModal('HOW_TO_PLAY')}
+            />
+          )}
 
-        {currentScreen === 'LOBBY' && room && (
-          <AuctionLobby 
-            room={room}
-            socketId={socketId}
-            onToggleReady={handleToggleReady}
-            onStartAuction={handleStartAuction}
-            onLeaveRoom={() => setCurrentScreen('MAIN_MENU')}
-          />
-        )}
+          {currentScreen === 'LOBBY' && room && (
+            <AuctionLobby 
+              room={room}
+              socketId={socketId}
+              onToggleReady={handleToggleReady}
+              onStartAuction={handleStartAuction}
+              onLeaveRoom={() => setCurrentScreen('MAIN_MENU')}
+            />
+          )}
 
-        {currentScreen === 'LIVE_AUCTION' && room && (
-          <LiveAuction 
-            room={room}
-            socketId={socketId}
-            onPlaceBid={handlePlaceBid}
-            onSkipPlayer={handleSkipPlayer}
-          />
-        )}
+          {currentScreen === 'LIVE_AUCTION' && room && (
+            <LiveAuction 
+              room={room}
+              socketId={socketId}
+              onPlaceBid={handlePlaceBid}
+              onSkipPlayer={handleSkipPlayer}
+            />
+          )}
 
-        {currentScreen === 'RESULTS' && room && (
-          <ResultsScreen 
-            room={room}
-            socketId={socketId}
-            onReturnMenu={() => setCurrentScreen('MAIN_MENU')}
-          />
-        )}
+          {currentScreen === 'RESULTS' && room && (
+            <ResultsScreen 
+              room={room}
+              socketId={socketId}
+              onReturnMenu={() => setCurrentScreen('MAIN_MENU')}
+            />
+          )}
+        </ErrorBoundary>
       </main>
 
       {/* Interactive Modals */}

@@ -8,49 +8,40 @@ import { ParticipantBar } from './ParticipantBar';
 import { PlayerReveal } from './PlayerReveal';
 import { PlayerProfileOverlay } from './PlayerProfileOverlay';
 import { SoldOverlay } from './SoldOverlay';
-import { audioService } from '../services/audioService';
 
 export const LiveAuction = ({
+  room,
   roomState,
-  currentPlayer,
-  highestBid,
-  highestBidder,
-  userPurse,
-  userName,
-  socket,
-  roomCode
+  socketId,
+  onPlaceBid,
+  onSkipPlayer
 }) => {
   const [showProfile, setShowProfile] = useState(false);
-  const [isRevealing, setIsRevealing] = useState(false);
 
-  const isSold = roomState?.status === 'SOLD' || roomState?.status === 'UNSOLD';
-  const lotIndex = roomState?.currentLotIndex || 1;
-  const totalLots = roomState?.totalLots || 408;
+  // Normalize room state whether passed as room or roomState
+  const activeRoom = room || roomState || {};
+  const currentPlayer = activeRoom.currentPlayer || null;
+  const currentBid = typeof activeRoom.currentBid === 'number' ? activeRoom.currentBid : 0;
+  const currentBidder = activeRoom.currentBidder || null;
+  const timer = typeof activeRoom.timer === 'number' ? activeRoom.timer : 15;
+  const participants = activeRoom.participants || [];
 
-  const handlePlaceBid = (amount) => {
-    if (!socket || !roomCode) return;
-    audioService.playBid();
-    socket.emit('place_bid', { roomCode, amount, bidderName: userName });
-  };
+  const currentUser = participants.find(p => p.id === socketId) || {};
+  const userBudget = typeof currentUser.budget === 'number' ? currentUser.budget : 100;
+  const userName = currentUser.name || 'Manager';
+  const minIncrement = activeRoom.settings?.bidIncrement || 1;
+  const lotIndex = (activeRoom.currentPlayerIndex || 0) + 1;
+  const totalLots = activeRoom.totalPlayers || activeRoom.playerDeck?.length || 408;
+  const isSold = activeRoom.status === 'SOLD' || activeRoom.status === 'UNSHORT';
 
   return (
     <div className="flex-grow flex flex-col justify-between p-margin-mobile md:p-margin-desktop relative z-10 w-full h-full select-none overflow-x-hidden">
-      {/* Incoming Lot Reveal Animation */}
-      <AnimatePresence>
-        {isRevealing && currentPlayer && (
-          <PlayerReveal 
-            player={currentPlayer} 
-            onComplete={() => setIsRevealing(false)} 
-          />
-        )}
-      </AnimatePresence>
-
       {/* Sold Celebratory Banner Overlay */}
       <AnimatePresence>
-        {isSold && roomState?.lastSoldInfo && (
+        {isSold && activeRoom.soldHistory && activeRoom.soldHistory.length > 0 && (
           <SoldOverlay 
-            soldInfo={roomState.lastSoldInfo}
-            isUnsold={roomState.status === 'UNSOLD'}
+            soldInfo={activeRoom.soldHistory[activeRoom.soldHistory.length - 1]}
+            isUnsold={activeRoom.status === 'UNSOLD'}
           />
         )}
       </AnimatePresence>
@@ -88,21 +79,21 @@ export const LiveAuction = ({
 
         {/* Server-Authoritative Timer */}
         <AuctionTimer 
-          timerSeconds={roomState?.timerSeconds || 15}
-          isPaused={roomState?.status === 'PAUSED'}
+          timerSeconds={timer}
+          isPaused={activeRoom.status === 'PAUSED'}
         />
       </div>
 
       {/* 
         MAIN 3-COLUMN AUCTION LAYOUT
         LEFT: Live Bids & Status
-        CENTER: Stable Unconstrained Player Stage (STRICTLY NON-SHRINKING)
+        CENTER: Dedicated Stable Player Stage (STRICTLY NON-SHRINKING)
         RIGHT: Current Highest Bid & Bid Controls
       */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center justify-between max-w-7xl mx-auto w-full my-auto py-2">
         {/* Left Column: Live Bid Feed (lg:col-span-3) */}
         <div className="lg:col-span-3 w-full flex flex-col gap-4 order-2 lg:order-1 flex-shrink-0">
-          <BidHistory bids={roomState?.bidHistory || []} />
+          <BidHistory bids={activeRoom.bidHistory || []} />
         </div>
 
         {/* Center Column: Dedicated Stable Player Stage (lg:col-span-5) */}
@@ -130,13 +121,11 @@ export const LiveAuction = ({
         {/* Right Column: Current Highest Bid & Bid Controls (lg:col-span-4) */}
         <div className="lg:col-span-4 w-full flex flex-col gap-4 order-3 flex-shrink-0">
           <BidPanel 
-            currentBid={highestBid}
-            highestBidder={highestBidder}
-            userPurse={userPurse}
-            minIncrement={roomState?.minIncrement || 1}
-            onBid={handlePlaceBid}
-            isHighestBidder={highestBidder === userName}
-            isSold={isSold}
+            currentBid={currentBid}
+            currentBidder={currentBidder}
+            userBudget={userBudget}
+            minIncrement={minIncrement}
+            onPlaceBid={onPlaceBid}
           />
         </div>
       </div>
@@ -144,7 +133,7 @@ export const LiveAuction = ({
       {/* Bottom Bar: Manager Purse Monitor */}
       <div className="w-full max-w-7xl mx-auto mt-4">
         <ParticipantBar 
-          participants={roomState?.participants || []}
+          participants={participants}
           currentUserName={userName}
         />
       </div>

@@ -2,14 +2,25 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { audioService } from '../services/audioService';
 
-export const BidPanel = ({ currentBid, currentBidder, userBudget, minIncrement, onPlaceBid, bidError }) => {
+export const BidPanel = ({ 
+  currentBid = 0, 
+  currentBidder = null, 
+  userBudget = 100, 
+  minIncrement = 1, 
+  onPlaceBid, 
+  bidError = null 
+}) => {
   const [customIncrement, setCustomIncrement] = useState(0);
 
-  const nextMinBid = currentBid === 0 ? 1 : currentBid + (customIncrement || minIncrement);
+  const safeBid = typeof currentBid === 'number' && !isNaN(currentBid) ? currentBid : 0;
+  const safeBudget = typeof userBudget === 'number' && !isNaN(userBudget) ? userBudget : 100;
+  const safeInc = typeof minIncrement === 'number' && !isNaN(minIncrement) ? minIncrement : 1;
+
+  const nextMinBid = safeBid === 0 ? 1 : safeBid + (customIncrement || safeInc);
 
   const handleBidClick = (amount) => {
     audioService.playClick();
-    onPlaceBid(amount);
+    if (onPlaceBid) onPlaceBid(amount);
   };
 
   return (
@@ -23,14 +34,14 @@ export const BidPanel = ({ currentBid, currentBidder, userBudget, minIncrement, 
         {/* Animated Bid Value */}
         <AnimatePresence mode="wait">
           <motion.div 
-            key={currentBid}
+            key={safeBid}
             initial={{ opacity: 0, y: -15, scale: 0.9 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 15 }}
             transition={{ duration: 0.2 }}
             className="font-display-lg text-5xl md:text-6xl font-bold text-secondary-fixed-dim drop-shadow-[0_0_20px_rgba(241,193,0,0.4)] my-1"
           >
-            ₹{currentBid} CR
+            ₹{safeBid} CR
           </motion.div>
         </AnimatePresence>
 
@@ -60,8 +71,8 @@ export const BidPanel = ({ currentBid, currentBidder, userBudget, minIncrement, 
         <div className="flex justify-between items-end border-b border-outline-variant pb-2">
           <div>
             <span className="font-label-caps text-[10px] text-on-surface-variant block">YOUR REMAINING PURSE</span>
-            <span className={`font-stat-value text-lg md:text-xl ${userBudget < nextMinBid ? 'text-error' : 'text-on-surface'}`}>
-              ₹{userBudget} CR
+            <span className={`font-stat-value text-lg md:text-xl ${safeBudget < nextMinBid ? 'text-error' : 'text-on-surface'}`}>
+              ₹{safeBudget} CR
             </span>
           </div>
 
@@ -77,9 +88,9 @@ export const BidPanel = ({ currentBid, currentBidder, userBudget, minIncrement, 
         <button
           onClick={() => handleBidClick(nextMinBid)}
           onMouseEnter={() => audioService.playHover()}
-          disabled={userBudget < nextMinBid}
+          disabled={safeBudget < nextMinBid}
           className={`w-full py-4 font-headline-xl text-2xl md:text-3xl uppercase font-bold flex items-center justify-center gap-3 relative overflow-hidden group clip-button active:scale-[0.98] transition-all shadow-[0_0_20px_rgba(0,230,60,0.3)] ${
-            userBudget < nextMinBid 
+            safeBudget < nextMinBid 
               ? 'bg-surface-container-high border border-outline-variant text-on-surface-variant cursor-not-allowed opacity-60' 
               : 'bg-primary-fixed-dim text-background hover:bg-primary-fixed'
           }`}
@@ -88,7 +99,7 @@ export const BidPanel = ({ currentBid, currentBidder, userBudget, minIncrement, 
           <div className="absolute inset-0 bg-white/25 translate-y-full group-hover:translate-y-0 transition-transform duration-300 pointer-events-none" />
           <span className="material-symbols-outlined text-3xl relative z-10">gavel</span>
           <span className="relative z-10 tracking-wider">
-            {userBudget < nextMinBid ? 'INSUFFICIENT FUNDS' : `BID ₹${nextMinBid} CR`}
+            {safeBudget < nextMinBid ? 'INSUFFICIENT FUNDS' : `BID ₹${nextMinBid} CR`}
           </span>
         </button>
 
@@ -97,9 +108,9 @@ export const BidPanel = ({ currentBid, currentBidder, userBudget, minIncrement, 
           {[1, 2, 5].map((inc) => (
             <button
               key={inc}
-              onClick={() => handleBidClick(currentBid === 0 ? inc : currentBid + inc)}
+              onClick={() => handleBidClick(safeBid === 0 ? inc : safeBid + inc)}
               onMouseEnter={() => audioService.playHover()}
-              disabled={userBudget < (currentBid + inc)}
+              disabled={safeBudget < (safeBid + inc)}
               className="bg-surface-container-high border border-outline-variant text-on-surface hover:border-primary-fixed-dim hover:text-primary-fixed-dim font-stat-value text-lg py-2.5 active:bg-surface-container-highest transition-all clip-corner-sm"
             >
               +{inc} CR
